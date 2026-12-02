@@ -57,6 +57,8 @@ WARNING: ValueSet.where(id = 'cdex-pwk01-attachment-report-type-code'): Error fr
 
 # 12. === This error is inherited from the R4 Subscription Backport IG. This inter-version issue should be fixed in a future release of the Backport IG. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/validation.20error.20with.20subscription.20backport.20dependency  ===
 
+WARNING: Bundle/cdex-task-inline-scenario1-subscription-notification: Bundle.entry[0].resource/*Parameters/206a4372-a348-41d1-a82e-fc9ebe8825af*/.parameter[3].value.ofType(code): ValueSet 'http://hl7.org/fhir/ValueSet/subscription-notification-type' not found
+
 # 13. === The ValueSet: https://terminology.hl7.org/5.1.0/ValueSet-usage-context-type.html and code "workflow" are valid, and this is a validation issue.  See chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/additional.20binding.20usagecontext.20valueset.20error/near/478379307 ===
 
 # 14. === Since FMG approval for publication, the latest ig-publisher emits a new warning about a deprecated slicing pattern.  We will correct it in the next release. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/deprecated.20pattern.20slicing ===
@@ -118,13 +120,8 @@ The canonical URL http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.co
 
 # 24. === These are inherited from the R4 Subscription Backport IG, which is built on FHIR 4.0.0 rather than 4.0.1, so its profiles and extensions cannot be resolved from a 4.0.1 guide. This inter-version issue has to be fixed in a future release of the Backport IG. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/validation.20error.20with.20subscription.20backport.20dependency ===
 
-%Unable to find profile http://hl7.org/fhir/uv/subscriptions-backport/StructureDefinition/backport-subscription nominated as the profile for which resource%
-%Unable to find profile http://hl7.org/fhir/uv/subscriptions-backport/StructureDefinition/backport-subscription-notification-r4 nominated as the profile for which resource%
-The extension http://hl7.org/fhir/uv/subscriptions-backport/StructureDefinition/backport-payload-content could not be found so is not allowed here
-The extension http://hl7.org/fhir/uv/subscriptions-backport/StructureDefinition/capabilitystatement-subscriptiontopic-canonical could not be found so is not allowed here
 This IG is version 4.0.1, while the IG 'hl7.fhir.uv.subscriptions-backport.r4' is from version 4.0.0
 %The ImplementationGuide is based on FHIR version 4.0.1 but package hl7.fhir.uv.subscriptions-backport.r4#1.1.0 is based on FHIR version 4.0.0%
-The canonical URL http://hl7.org/fhir/uv/subscriptions-backport/ImplementationGuide/hl7.fhir.uv.subscriptions-backport doesn't point to an actual ImplementationGuide resource
 
 # 25. === These URL values are illustrative endpoints and identifiers in examples, not resolvable canonicals. The hapi.fhir.org queries show the over-the-wire search used in a scenario, and the urn:oid and /Binary values stand in for a local system's identifier and attachment. ===
 
