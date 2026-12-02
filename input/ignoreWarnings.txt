@@ -1,35 +1,34 @@
 == Suppressed Messages ==
 
-# 01. === CDex needs a contained patient for 3 specific demographic elements US Core variance approved: https://jira.hl7.org/browse/FHIR-46780 ===
+# 01. === CDex needs a contained patient for 3 specific demographic elements. US Core variance approved: https://jira.hl7.org/browse/FHIR-46780 ===
 
 WARNING: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-patient-demographics').baseDefinition: US FHIR Usage rules require that all profiles on Patient derive from the core US profile. See https://confluence.hl7.org/display/CGP/US+Core+Variance+Request+Process
 
-# 02. === CDex needs a contained PractitionerRole to communicate the identifiers for both the provider practitioner and organization using Task.owner which is limited to max=1 reference. A Jira ticket has been lodged for Task to allow for >1 task.for element to address this issue.  This is the appropriate use of contained because the content referred to in the contained resource does not have an independent existence apart from the resource that contains it.  Furthermore, US Core does not require but recommends that contained resource conform to US Core.  US Core variance approved: https://jira.hl7.org/browse/FHIR-46779 ===
+# 02. === CDex needs a contained PractitionerRole to communicate the identifiers for both the provider practitioner and organization using Task.owner, which is limited to max=1 reference. A Jira ticket has been lodged for Task to allow for >1 `task.for` element to address this issue.  This is the appropriate use of contained because the content referred to in the contained resource does not have an independent existence apart from the resource that contains it.  Furthermore, US Core does not require but recommends that contained resources conform to US Core.  US Core variance approved: https://jira.hl7.org/browse/FHIR-46779 ===
 
 WARNING: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-practitionerrole').baseDefinition: US FHIR Usage rules require that all profiles on PractitionerRole derive from the core US profile. See https://confluence.hl7.org/display/CGP/US+Core+Variance+Request+Process
 
 
-# 03. === These Profiles are used in the attachment requests examples Cdex Task Example 19, CDex Task Example 20 as a contained resources. ===
+# 03. === These Profiles are used in the attachment request examples CDex Task Example 19, CDex Task Example 20 as contained resources. ===
 
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-patient-demographics'): The Implementation Guide contains no explicitly linked examples for this profile
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-practitionerrole'): The Implementation Guide contains no explicitly linked examples for this profile
 
 
-# 04. === These examples demonstrate DocumentReference Payloads for an operation. The actual content is inline base64 encoded data. Since the narrative would be the human-readable metadata about the document which is easily parsed, we think it add little value for the cost of adding it. ===
+# 04. === These examples demonstrate DocumentReference Payloads for an operation. The actual content is inline base64 encoded data. Since the narrative would be the human-readable metadata about the document which is easily parsed, it adds little value relative to the cost of adding it. ===
 
 %Constraint failed: dom-6: 'A resource should have narrative for robust management%
 
 
-# 05. === These examples use example.org code system to show how translations ( i.e. local codes) could be used in addition to standard code systems. ===
+# 05. === These examples use the example.org code system to show how translations ( i.e., local codes) could be used in addition to standard code systems. ===
 
 %A definition for the code system 'http://example.org/lab-results' could not be found%
 
-# 06. === These examples uses example.org to reference a base questionnaire URI from which it is derived to code system to demonstrate the structure not the content ===
+# 06. === These examples use `example.org` to reference the base questionnaire URI from which it is derived, to demonstrate the structure and not the content. ===
 
 The questionnaire 'http://example.org/base_adaptive_questionnaire' referred to in the derivation could not be found
 
-
-# 07. === These CodeSystems and ValueSets are in FHIR Core/THO and not under the direct control of Da Vinci editors ===
+# 07. === These CodeSystems and ValueSets are in FHIR Core/Terminology.HL7.org (THO) and not under the direct control of Da Vinci editors ===
 
 %Reference to draft CodeSystem http://hl7.org/fhir/task-status|%
 %Reference to draft CodeSystem urn:iso-astm:E1762-95:2013|%
@@ -39,15 +38,15 @@ The questionnaire 'http://example.org/base_adaptive_questionnaire' referred to i
 %Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/condition-category|%
 %Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/provenance-participant-type|%
 
-# 08. === The Da Vinci Team is aware of this plans to move them in a future publication cycle ===
+# 08. === The Da Vinci Team is aware of this and plans to move them in a future publication cycle ===
 
 Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
-# 09. === These examples use example.org code system to show fictitious claim to demonstrate the structure and transaction and not the content  ===
+# 09. === These examples use the `example.org` code system to show fictitious claim to demonstrate the structure and transaction and not the content  ===
 
 %A definition for CodeSystem 'http://example.org/fhir/communication-category' could not be found%
 
-# 10. === FHIR R4 http://hl7.org/fhir/ValueSet/formatcodes is in error which is has been corrected in the FHIR R5. The guide is referencing the "HL7 ValueSet of Format Codes for use with Document Sharing" that is used in R5 ===
+# 10. === FHIR R4 http://hl7.org/fhir/ValueSet/formatcodes is in error, which is has been corrected in the FHIR R5. The guide is referencing the "HL7 ValueSet of Format Codes for use with Document Sharing" that is used in R5 ===
 
 %The Coding provided (http://terminology.hl7.org/CodeSystem/v3-HL7DocumentFormatCodes#urn:hl7-org:sdwg:ccda-structuredBody:2.1) was not found in the value set 'DocumentReference Format Code Set'%
 
@@ -56,13 +55,13 @@ Most code systems defined in HL7 IGs will need to move to THO later during the p
 %Unable to expand included value set 'http://hl7.org/fhir/us/davinci-cdex/ValueSet/cdex-pwk01-attachment-report-type-code'%
 WARNING: ValueSet.where(id = 'cdex-pwk01-attachment-report-type-code'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://codesystem.x12.org/005010/755' could not be found, so the value set cannot be expanded
 
-# 12. === This error is inherited from the R4 Subscription Backport IG. This interversion should be fixed in a future release of the Backport IG. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/validation.20error.20with.20subscription.20backport.20dependency  ===
+# 12. === This error is inherited from the R4 Subscription Backport IG. This inter-version issue should be fixed in a future release of the Backport IG. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/validation.20error.20with.20subscription.20backport.20dependency  ===
 
-# 13. === The Valueset: https://terminology.hl7.org/5.1.0/ValueSet-usage-context-type.html and code "workflow" are valid and this is a validation issue  see chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/additional.20binding.20usagecontext.20valueset.20error/near/478379307 ===
+# 13. === The ValueSet: https://terminology.hl7.org/5.1.0/ValueSet-usage-context-type.html and code "workflow" are valid, and this is a validation issue.  See chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/additional.20binding.20usagecontext.20valueset.20error/near/478379307 ===
 
-# 14. === Since FMG approval for publication, the latest ig-publisher emits a new warning about a deprecation slicing pattern.  We will correct it in the next release. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/deprecated.20pattern.20slicing ===
+# 14. === Since FMG approval for publication, the latest ig-publisher emits a new warning about a deprecated slicing pattern.  We will correct it in the next release. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/deprecated.20pattern.20slicing ===
 
-# 15. === Da Vinci Project Specific Warning: This Ballot version did not have any Jira trackers associated with it ===
+# 15. === Da Vinci Project Specific Warning: This version did not have any Jira trackers associated with it ===
 
 WARNING: DA VINCI: The Change Log page (changes.html) does not include any Jira tracker items links for the section with title Version = 2.0.0-ballot
 
@@ -86,7 +85,7 @@ WARNING: DA VINCI: There must be a menu item under Background called Project and
 WARNING: DA VINCI: The third menu item should have the label Specification.
 WARNING: DA VINCI: There must be a menu item with the label Base Specs.
 
-# 19. === Da Vinci Project Specific Warning: This conflicts with the CDex menu navigation style of using submenu for enhanced navigation and cannot be implemented based on it validation rules of a top top level link ===
+# 19. === Da Vinci Project Specific Warning: This conflicts with the CDex menu navigation style of using submenus for enhanced navigation and cannot be implemented based on its validation rules of a top-level link ===
 
 WARNING: DA VINCI: The first menu item should have the label IG Home.
 
@@ -95,7 +94,7 @@ WARNING: DA VINCI: The first menu item should have the label IG Home.
 
 WARNING: DA VINCI: The Propose a Change link must start with https://jira.hl7.org/secure/CreateIssueDetails!init.jspa?pid=10405&issuetype=10600&customfield_11302=
 
-# 21. === The profile definitions conform to 3 versions of US Core Practitioner via `meta.profile'. This warning means the examples matches all of them, which is the intent.  Listing of all US conformant US Core profiles is an alternative to creating a single CDex Profile for Patient and Practitioner (or choosing a single US Core Profile) that conforms to  all three US Core versions.  We chose this option because it is direct (vs indirection) and thus easier to understand.  See related chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/multiple.20version.20of.20IG.20in.20meta.20profile.20warning ===
+# 21. === The profile definitions conform to 3 versions of US Core Practitioner via `meta.profile`. This warning means the examples match all of them, which is the intent.  Listing all conformant US Core profiles is an alternative to creating a single CDex Profile for Patient and Practitioner (or choosing a single US Core Profile) that conforms to  all three US Core versions.  We chose this option because it is direct (vs indirection) and thus easier to understand.  See related chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/multiple.20version.20of.20IG.20in.20meta.20profile.20warning ===
 
 %Found multiple matching profiles for urn:uuid:0820c16d-91de-4dfa-a3a6-f140a516a9bc among choices:%
 
@@ -133,7 +132,7 @@ The canonical URL http://hl7.org/fhir/uv/subscriptions-backport/ImplementationGu
 No definition could be found for URL value 'urn:oid:1.3.6.1.4.1.22812.4.111.0.4.1.2.1'
 No definition could be found for URL value '/Binary/cdex-example-hpnote'
 
-# 26. === X12 Code Systems are referenced in the guide but not freely available due to IP issues. The validator now reports the unresolvable code system as an unresolved URL value as well. ===
+# 26. === X12 Code Systems are referenced in the guide but not freely available due to intellectual property (IP) issues. The validator now reports the unresolvable code system as an unresolved URL value as well. ===
 
 No definition could be found for URL value 'https://codesystem.x12.org/005010/755'
 
@@ -149,12 +148,12 @@ No definition could be found for URL value 'https://codesystem.x12.org/005010/75
 
 # 29. === Adding a key to an additional binding changes a terminology binding, which is out of scope for a technical correction. CDex will add the keys in the next release. ===
 
-# 30. === Da Vinci Project Specific Warning: The Downloads page does link the full content of this IG. Because pages now render under /en/, the link is written as ../full-ig.zip, which this check does not recognize. ===
+# 30. === Da Vinci Project Specific Warning: The Downloads page does link to the full content of this IG. Because pages now render under /en/, the link is written as ../full-ig.zip, which this check does not recognize. ===
 
 # 31. === Da Vinci Project Specific Warning: CDex does not override this. The template already supplies shownav as "y" (see _data/info.json), but this check tests for the literal value "true", so it reports a missing parameter that is in fact set. There is no override to remove. ===
 
 
-# 32. === The duplicate anchor Ids are a rendering artifact of the IG Publisher's document narrative generator, which renders the subject inline and again as a Bundle entry. ===
+# 32. === The duplicate anchor IDs are a rendering artifact of the IG Publisher's document narrative generator, which renders the subject inline and again as a Bundle entry. ===
 
 %The html source has duplicate anchor Ids: 970af6c9-5bbd-4067-b6c1-d9b2c823aece%
 
@@ -179,7 +178,7 @@ INFORMATION: en/StructureDefinition-cdex-task-data-request.html: The html source
 
 INFORMATION: en/changes.html: The html source contains the word 'SHALL'%
 
-# 38. === These conformance clauses are marked with a markup the validator does not recognize - a superscripted "§" at the end of the phrase. ===
+# 38. === These conformance clauses are marked with markup the validator does not recognize - a superscripted "§" at the end of the phrase. ===
 
 INFORMATION: en/attachments-conformance.html: The html source contains the word 'SHALL'%
 INFORMATION: en/background.html: The html source contains the word 'SHALL NOT'%
@@ -193,13 +192,13 @@ INFORMATION: en/signatures.html: The html source contains the word 'SHALL'%
 INFORMATION: en/task-based-approach.html: The html source contains the word 'SHALL'%
 INFORMATION: en/task-based-conformance.html: The html source contains the word 'SHALL'%
 
-# 39. === The old-artifacts parameter is honoured by the Da Vinci template (it reaches the template as site.data.info.oldartifacts and selects the static artifacts layout), but the publisher does not carry it in its list of known parameter codes. ===
+# 39. === The old-artifacts parameter is honored by the Da Vinci template (it reaches the template as site.data.info.oldartifacts and selects the static artifacts layout), but the publisher does not carry it in its list of known parameter codes. ===
 
 # 40. === The static artifacts layout selected by old-artifacts does not render a terminology parameters section, so the expansion parameters fragment the publisher generates is not included on any page. The expansion parameters themselves still apply to value set expansion. ===
 
 The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
 
-# 41. === Informational and Warning QA messages for signed resources - note that this version predates the FHIR R6 FHIR Signatures rules and Guidance. We will update  CDex signature guidance and example to comply with FHIR R6 signatures, or, if it gets superseded by another Implementation Guide, deprecate the CDex guidance and comply with the guidance that replaces it. ===
+# 41. === Informational and Warning QA messages for signed resources - note that this version predates the FHIR R6 Signatures rules and Guidance. We will update  CDex signature guidance and examples to comply with FHIR R6 signatures, or, if it gets superseded by another Implementation Guide, deprecate the CDex guidance and comply with the guidance that replaces it. ===
 
 %There is no value for sigFormat. In the absence of a stated signature format, the signature cannot be interpreted reliably (or validated)%
 %Signature looks like application/jose, so validating accordingly%
@@ -212,7 +211,7 @@ The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produ
 %Signing Certificate Details: Subject=%
 %Signing Certificate Source: -----BEGIN CERTIFICATE-----%
 
-# 42 === These example illustrate Bundle examples and the Condition code might not include laterality ====
+# 42. === These examples illustrate Bundles in which the Condition code might not include laterality ===
 
 371241001 ('Proximal interphalangeal joint structure of lesser toe') can be on either side, but no side is given - in the code, the body site, or a laterality
 
