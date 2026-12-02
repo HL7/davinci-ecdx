@@ -11,7 +11,7 @@
 
 <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">IG Home
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">IG Home
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -30,7 +30,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Background
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Background
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -58,7 +58,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Direct Query
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Direct Query
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -86,7 +86,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Task Based Approach
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Task Based Approach
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -138,7 +138,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Attachments
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Attachments
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -163,7 +163,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Signatures
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Signatures
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -191,7 +191,7 @@
     <a href="security.html">Security and Privacy</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">FHIR Artifacts
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">FHIR Artifacts
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -249,7 +249,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Support
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Support
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
