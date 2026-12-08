@@ -274,7 +274,7 @@
     "onBehalfOf": {
       "reference": "https://example.org/Organization/123"
     },
-    "targetFormat": "application/fhir+json; canonicalization=http://hl7.org/fhir/canonicalization/json#document",
+    "targetFormat": "application/fhir+json; canonicalization=\"http://hl7.org/fhir/canonicalization/json#document\"",
     "type": [
       {
         "code": "1.2.840.10065.1.12.1.5",
