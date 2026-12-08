@@ -109,14 +109,9 @@ The canonical URL http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.co
 The canonical URL http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core points to the package hl7.fhir.us.core which is inconsistent with the stated packageId of hl7.fhir.us.core.v610
 %There are multiple different potential matches for the url%
 
-# 23. === 2.1.1 is a technical correction. Every dependency stays pinned at the version published in 2.1.0, so the publisher's advice to move to a newer release does not apply to this release. The trailing wildcard absorbs the "most recent appropriate version" value, which changes as those guides publish. ===
+# 23. === The publisher's advice to move to a newer release does not apply to this release which based on US Core 3.1.1, 6.1.0, 7.0.0.
 
 %The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08, but the most recent appropriate version is%
-%The ImplementationGuide uses package hl7.fhir.us.davinci-hrex#1.1.0 released on 2024-12-10, but the most recent appropriate version is%
-%The ImplementationGuide uses package hl7.fhir.us.davinci-pas#2.1.0 released on 2024-12-20, but the most recent appropriate version is%
-%The ImplementationGuide uses package hl7.fhir.us.davinci-dtr#2.1.0 released on 2024-12-21, but the most recent appropriate version is%
-%The ImplementationGuide uses package hl7.fhir.us.carin-bb#2.0.0 released on 2022-11-28, but the most recent appropriate version is%
-%The ImplementationGuide uses package hl7.fhir.uv.sdc#3.0.0 released on 2022-03-08, but the most recent appropriate version is%
 
 # 24. === These are inherited from the R4 Subscription Backport IG, which is built on FHIR 4.0.0 rather than 4.0.1, so its profiles and extensions cannot be resolved from a 4.0.1 guide. This inter-version issue has to be fixed in a future release of the Backport IG. See this chat: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/validation.20error.20with.20subscription.20backport.20dependency ===
 
@@ -212,4 +207,6 @@ The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produ
 
 371241001 ('Proximal interphalangeal joint structure of lesser toe') can be on either side, but no side is given - in the code, the body site, or a laterality
 
+# 43. === Even thought there are no changes for this technical correction, the default behavior of pinning to the the current version is correct  ===
 
+Pinned the version of http://hl7.org/fhir/us/davinci-cdex/CodeSystem/cdex-temp to 2.1.1 from choices of 2.1.0 (hl7.fhir.us.davinci-cdex#2.1.0), 2.1.1 (hl7.fhir.us.davinci-cdex#2.1.1)

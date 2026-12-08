@@ -10,6 +10,13 @@ meta:
     - url: http://hl7.org/fhir/StructureDefinition/instance-description
       valueMarkdown: >-
         This example is a simple data request Questionnaire used in the Task Based and Attachments transactions. It is adapted from the Da Vinci DTR IG.
+
+extension:
+  - url: 'http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm'
+    valueCoding:
+      system: 'http://hl7.org/fhir/version-algorithm'
+      code: semver
+      display: SemVer
 name: HomeOxygenTherapyQuestionnaire
 title: Home Oxygen Therapy Questionnaire
 url: 'http://example.org/cdex-questionnaire-example1'
