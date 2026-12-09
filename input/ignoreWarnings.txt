@@ -33,7 +33,6 @@ The questionnaire 'http://example.org/base_adaptive_questionnaire' referred to i
 %Reference to draft CodeSystem http://hl7.org/fhir/task-status|%
 %Reference to draft CodeSystem urn:iso-astm:E1762-95:2013|%
 %Reference to draft CodeSystem http://hl7.org/fhir/claim-use|%
-%Reference to draft CodeSystem http://hl7.org/fhir/uv/sdc/CodeSystem/temp|%
 %Reference to draft CodeSystem http://hl7.org/fhir/us/davinci-pas/CodeSystem/PASTempCodes|%
 %Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/condition-category|%
 %Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/provenance-participant-type|%
@@ -210,3 +209,7 @@ The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produ
 # 43. === Even thought there are no changes for this technical correction, the default behavior of pinning to the the current version is correct  ===
 
 Pinned the version of http://hl7.org/fhir/us/davinci-cdex/CodeSystem/cdex-temp to 2.1.1 from choices of 2.1.0 (hl7.fhir.us.davinci-cdex#2.1.0), 2.1.1 (hl7.fhir.us.davinci-cdex#2.1.1)
+
+# 44. === DTR 2.2.0 is the current published release of DTR. The "3.0.1" the publisher reports is a deprecated, unlisted STU3 package in the package registry (from Simplifier), not an HL7 DTR release, so the advice to move to it does not apply. ===
+
+%The ImplementationGuide uses package hl7.fhir.us.davinci-dtr#2.2.0 released on 2026-03-27, but the most recent appropriate version is 3.0.1%

@@ -86,7 +86,7 @@
     }
   ],
   "implementationGuide": [
-    "http://hl7.org/fhir/us/davinci-dtr/ImplementationGuide/hl7.fhir.us.davinci-dtr|2.1.0"
+    "http://hl7.org/fhir/us/davinci-dtr/ImplementationGuide/hl7.fhir.us.davinci-dtr|2.2.0"
   ],
   "_implementationGuide": [
     {

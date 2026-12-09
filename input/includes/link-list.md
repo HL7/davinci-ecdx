@@ -48,8 +48,8 @@
 [Task]: {{site.data.fhir.path}}task.html
 [CommunicationRequest]: {{site.data.fhir.path}}communicationrequest.html
 [contained]: {{site.data.fhir.path}}references.html#contained
-[HRex Task Data Request Profile]: {site.data.fhir.ver.hrex}}/StructureDefinition-hrex-task-data-request.html
-[Task Subscription Topic]: {site.data.fhir.ver.hrex}}/StructureDefinition-hrex-task-data-request.html
+[HRex Task Data Request Profile]: {{site.data.fhir.ver.hrex}}/StructureDefinition-hrex-task-data-request.html
+[Task Subscription Topic]: {{site.data.fhir.ver.hrex}}/SubscriptionTopic-Task.html
 [CDex Task Data Request Profile]: StructureDefinition-cdex-task-data-request.html
 [CommunicationRequest]: {{site.data.fhir.path}}communicationrequest.html
 [ServiceRequest]: {{site.data.fhir.path}}servicerequest.html
@@ -142,14 +142,14 @@
 [Using Da Vinci DTR to Complete the Questionnaire]: requesting-attachments-questionnaire.html#using-da-vinci-dtr-to-complete-the-questionnaire
 [Conforming to CDex Attachments]: attachments-conformance.html
 [Request for Additional Information]: {{site.data.fhir.ver.pas}}/additionalinfo.html
-[SDC Questionnaire Response Profile]:{{site.data.fhir.ver.sdc}}StructureDefinition-sdc-questionnaireresponse.html
-[SDC Adaptive Questionnaire Response Profile]:{{site.data.fhir.ver.sdc}}StructureDefinition-sdc-questionnaireresponse-adapt.html
+[SDC Questionnaire Response Profile]:{{site.data.fhir.ver.sdc}}/StructureDefinition-sdc-questionnaireresponse.html
+[SDC Adaptive Questionnaire Response Profile]:{{site.data.fhir.ver.sdc}}/StructureDefinition-sdc-questionnaireresponse-adapt.html
 [45 CFR 164.506 Treatment, Payment, and Health Care Operations (TPO)]: https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506
 [*must support*]: {{site.data.fhir.ver.hrex}}/conformance.html
 [DTR SMART App Launch]: requesting-attachments-questionnaire.html#dtr-smart-app-launch
 [Conforming to CDex Task Based Approach]: task-based-conformance.html
 [Signature Extension]: http://hl7.org/fhir/StructureDefinition/questionnaireresponse-signature
-[DTR Standard Questionnaire]: {{site.data.fhir.ver.dtr}}StructureDefinition-dtr-std-questionnaire.html
+[DTR Standard Questionnaire]: {{site.data.fhir.ver.dtr}}/StructureDefinition-dtr-std-questionnaire.html
 [signatureRequired]: http://hl7.org/fhir/StructureDefinition/questionnaire-signatureRequired
 [CDex Signature Profile]: StructureDefinition-cdex-signature.html
 [CDex Signature Datatype Profile]: StructureDefinition-cdex-signature.html

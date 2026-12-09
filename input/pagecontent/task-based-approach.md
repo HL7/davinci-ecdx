@@ -263,7 +263,7 @@ Da Vinci CDex Data Sources who choose to support Subscription **SHALL** comply w
 
 ##### HRex Task Subscription Topic
 
-The Da Vinci Health Record Exchange (HRex) guide formally defines the [HRex Task Subscription Topic](https://build.fhir.org/ig/HL7/davinci-ehrx/SubscriptionTopic-Task.html) Subscription Topic as a [SubscriptionTopic], a resource defined in FHIR R4B and later versions.
+The Da Vinci Health Record Exchange (HRex) guide formally defines the [HRex Task Subscription Topic]({{site.data.fhir.ver.hrex}}/SubscriptionTopic-Task.html) Subscription Topic as a [SubscriptionTopic], a resource defined in FHIR R4B and later versions.
 
 - The Data Source **SHALL** support the HRex Task Subscription Topic and **MAY** support other subscription topics.
 
