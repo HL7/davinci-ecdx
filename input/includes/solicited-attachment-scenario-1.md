@@ -90,5 +90,6 @@ Content-Type: application/fhir+json;charset=utf-8
 
 #####  Rendered Documents
 
-
-<embed  type="application/pdf" frameborder="1" width="640" height="480" src="data:application/pdf;base64,{{site.data.cdex-parameters-example3.parameter[7].part.[2].resource.content[0].attachment.data}}"/>
+<div>
+<img src="progress-note-sample2.png" class="img-responsive" alt="Sample progress note (2 pages)" width="640"/>
+</div>

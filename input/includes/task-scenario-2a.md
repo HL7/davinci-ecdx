@@ -72,6 +72,7 @@ GET [base]Task/cdex-task-example7
 ##### Step 3 - Rendered Documents
 
 
-<embed  type="application/pdf" frameborder="1" width="640" height="480" src="data:application/pdf;base64,{{site.data.cdex-task-example7.contained[0].entry[0].resource.content[0].attachment.data}}"/>
-
+<div>
+<img src="progress-note-sample1.png" class="img-responsive" alt="Sample progress note (2 pages)" width="640"/>
+</div>
 
