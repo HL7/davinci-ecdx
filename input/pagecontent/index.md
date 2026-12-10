@@ -1,8 +1,9 @@
-
+<!-- {% raw %}
 {% include whats-new-2.1.1.md %}
 {:.note-to-balloters }
 
 {%include new-content-note.md %}
+{% endraw %} -->
 
 ### Introduction
 

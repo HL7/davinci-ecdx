@@ -72,7 +72,7 @@ The sequence diagram in Figure 6 below summarizes the fundamental interaction be
 
 {% include img.html img="task-sequencediagram.svg" caption="Figure 6" %}
 
-<sup>†</sup><span class="bg-success" markdown="1"> The CDex Task Based Approach assumes that the actor requesting the information and the actor creating the Task are the same, but implementers that use the CDex Task model can define a different Task creation workflow. For example, in the [Da Vinci Prior Authorization Support (PAS)] solicited attachment workflow, the Provider creates the Task in response to the Payer's request for additional information. See the [Request for Additional Information] section of the PAS Implementation Guide.</span><!-- new-content -->
+<sup>†</sup> The CDex Task Based Approach assumes that the actor requesting the information and the actor creating the Task are the same, but implementers that use the CDex Task model can define a different Task creation workflow. For example, in the [Da Vinci Prior Authorization Support (PAS)] solicited attachment workflow, the Provider creates the Task in response to the Payer's request for additional information. See the [Request for Additional Information] section of the PAS Implementation Guide.
 
 ### Discovery of Identifiers
 

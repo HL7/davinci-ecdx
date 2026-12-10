@@ -1,8 +1,8 @@
-<div class="bg-success" markdown="1">
+
 
 ### Version = 2.1.1
 - Publication Date: TBD, coordinated with the Da Vinci technical corrections
-- URL: https://hl7.org/fhir/us/davinci-cdex/STU2.1.1
+- URL: https://hl7.org/fhir/us/davinci-cdex/2.1.1
 - Based on FHIR version: 4.0.1
 
 The changes in this technical correction have been reviewed and commented upon by the public through the HL7 errata process. The [HL7 International Payer/Provider Information Exchange Work Group](http://www.hl7.org/Special/committees/claims) members agreed to and voted on the resolution of the community review comments and edits to this guide.
@@ -36,7 +36,7 @@ The changes in this technical correction have been reviewed and commented upon b
 7. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
 8. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
 
-</div><!-- new-content -->
+
 
 ### Version = 2.1.0
 - Publication Date: 2025-01-15

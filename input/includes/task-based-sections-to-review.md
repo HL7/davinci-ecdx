@@ -13,7 +13,7 @@ The [Task Based Approach] page documents the general approach to using Task to r
 In the more general CDex Task Based Approach, the Data Consumer polls or subscribes to Task status updates and *pulls* the data when the Task is complete. In contrast, for CDex Attachments, the Provider *pushes* the data to the Payer-supplied endpoint using the [`$submit-attachment`] operation, as documented on the [Sending Attachments] page.
 
 
-<div class="bg-success" markdown="1">
+
 
 #### Who Requests the Information and Who Creates the Task
 
@@ -22,7 +22,7 @@ same. In the general CDex [Task Based Approach], and in CDex Attachments, the Da
 both. For CDex Attachments, the Data Consumer is the Payer, which creates the [CDex Task Attachment Request Profile] and POSTs it to the Provider to communicate the request.
 
 In the Da Vinci Prior Authorization Support (PAS) the [Request for Additional Information] workflow, the Payer requests the additional information in an X12 278 Response or a [PAS Claim Response Bundle], but the Provider creates the [PAS Task] to communicate the request and supply the launch context for a [Da Vinci DTR] application. See the [Using CDex Attachments with DaVinci PAS] page for a comparison between CDex and PAS.
-</div><!-- new-content -->
+
 
 #### CDex Task Attachment Request Profile
 
