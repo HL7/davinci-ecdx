@@ -368,10 +368,10 @@ parameters:
     - fsh-generated/resources
     - input/examples
     # - input/fexamples-inline
-  path-pages:
-    - input/pagecontent
-    - input/intro-notes
-    - fsh-generated/includes
+  # path-pages:
+  #   - input/pagecontent
+  #   - input/intro-notes
+  #   - fsh-generated/includes
   path-expansion-params: 'input/_resources/exp-params.json'  # for using US ed of SNOMED (path is relative to the IG resource named in ig.ini, now at the repo root)
   # path-liquid: # list of relative paths that contains liquid templates for generating narrative
   #   - liquid
