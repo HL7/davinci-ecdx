@@ -101,7 +101,7 @@
       "id": "pas",
       "packageId": "hl7.fhir.us.davinci-pas",
       "uri": "http://hl7.org/fhir/us/davinci-pas/ImplementationGuide/hl7.fhir.us.davinci-pas",
-      "version": "2.2.1"
+      "version": "current"
     },
     {
       "id": "c4bb",
@@ -113,7 +113,7 @@
       "id": "dtr",
       "packageId": "hl7.fhir.us.davinci-dtr",
       "uri": "http://hl7.org/fhir/us/davinci-dtr/ImplementationGuide/hl7.fhir.us.davinci-dtr",
-      "version": "2.2.0"
+      "version": "current"
     },
     {
       "id": "sdc",
