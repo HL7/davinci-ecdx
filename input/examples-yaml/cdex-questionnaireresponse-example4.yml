@@ -65,7 +65,7 @@ extension:
                         code: NPI
                         display: National Provider Identifier
                   system: http://hl7.org/fhir/sid/us-npi
-                  value: '9941339108'
+                  value: '9941339100'
                 display: 'CDex example provider'
             onBehalfOf:
                 identifier:
