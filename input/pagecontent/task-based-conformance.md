@@ -8,9 +8,7 @@
 CDex Task-based transactions have many optional capabilities. Systems may choose some or all of these capabilities and implement any combination. Refer to the CDex [CapabilityStatements] resources for conformance expectations for the various actors and roles. In contrast to the expectations in the CDex CapabilityStatements, Systems should define what they support in their local capability statement in one or more of the following ways:
 
 1. (Preferred) Formally derived implementable profile from [CDex Task Data Request Profile]
-2. Document their systems' capabilities for requesting attachments in `CapabilityStatement.rest.resource.documentation` for the Task resource.
-3. (Preferred) Formal [OperationDefinition] derived from [`$submit-attachment`]
-4. Document their systems' capabilities for submitting attachments in `CapabilityStatement.rest.documentation`
+2. Document their systems' capabilities for requesting data in `CapabilityStatement.rest.resource.documentation` for the Task resource.
 
 ### Actors for [CDex Task Data Request Profile]
 
@@ -21,7 +19,7 @@ CDex Task-based transactions have many optional capabilities. Systems may choose
 
 |Capability|Required|Optional|
 |:---:|:---:|:---:|
-|Signatures|{{OK}}||
+|Signatures||{{OK}}|
 |Polling|{{OK}}||
 |Subscriptions||{{OK}}|
 |Support of Provenance||{{OK}}|
@@ -32,10 +30,10 @@ CDex Task-based transactions have many optional capabilities. Systems may choose
 
 |Capability|Must Support*|Optional|
 |:---:|:---:|:---:|
-|Requesting Attachments Using Attachment Codes|{{OK}}||
-|Requesting Attachments Using FHIR RESTful Query Syntax|{{OK}}||
-|Requesting Attachments Using Free Text||{{OK}}|
-|Requesting Attachments Using Questionnaire||{{OK}}|
+|Requesting Data Using Codes|{{OK}}||
+|Requesting Data Using FHIR RESTful Query Syntax|{{OK}}||
+|Requesting Data Using Free Text||{{OK}}|
+|Requesting Data Using Questionnaire||{{OK}}|
 |Support of Contained Task Outputs||{{OK}}|
 |Signatures|{{OK}}||
 |Representing The Purpose Of Use (POU) For The Requested Data||{{OK}}|
