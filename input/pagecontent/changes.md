@@ -41,6 +41,7 @@ The changes in this technical correction have been reviewed and commented upon b
 10. **Applied**: (Correction) Remove the informational guidance advertising future supplemental guides [FHIR-59822](https://jira.hl7.org/browse/FHIR-59822) [See Changes Here](index.html)
 11. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
 12. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
+13. **Applied**: (Correction) Align the $submit-attachment parameters table on the Attachments Conformance page with the OperationDefinition. [FHIR-60236](https://jira.hl7.org/browse/FHIR-60236) [See Changes Here](attachments-conformance.html#submit-attachment-parameters-for-sending-attachments)
 {:start="7"}
 
 

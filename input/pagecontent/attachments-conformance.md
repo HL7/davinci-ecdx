@@ -80,14 +80,14 @@ CDex Task Attachment Request Profile |{{X}}|{{OK}}|{{X}}|{{OK}}
 |TrackingId|{{OK}}||
 |AttachTo|{{OK}}(see above)||
 |PayerId||{{OK}}|
-|OrganizationId|{{OK}}||
-|ProviderId|{{OK}}||
+|OrganizationId|{{OK}}(at least one of OrganizationId or ProviderId)||
+|ProviderId|{{OK}}(at least one of OrganizationId or ProviderId)||
 |MemberId|{{OK}}||
 |ServiceDate|{{OK}}(claims)|{{OK}}(prior authorization)|
 |Attachment.LineItem||{{OK}}|
 |Attachment.Code||{{OK}}(It SHOULD be present when submitting unsolicited attachments)|
 |Attachment.Content|{{OK}}(DocumentReference, QuestionnaireResponse if support Requesting Attachments Using Questionnaire)|{{OK}}(Servers SHOULD support other FHIR types)|
-|Attachment.Final||{{OK}}|
+|Final||{{OK}}|
 {:.grid}
 
 {% include link-list.md %}
