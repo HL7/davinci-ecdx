@@ -11,9 +11,9 @@ The current state of healthcare data exchange is typically limited to a single, 
 |TPO|HL7 ACTReason POU TPO Codes|CDex POU Codes|
 |---|---|---|
 |T|TREAT|TREAT*|
-|T||treatment-noa**|
-|P||payment-noa**|
-|O||operations-noa**|
+|T||treatment-noe**|
+|P||payment-noe**|
+|O||operations-noe**|
 |P|HPAYMT|COVERAGE*|
 |P|HPAYMT|CLMATTCH*|
 |P|HPAYMT|COVAUTH*|
@@ -36,9 +36,9 @@ The current state of healthcare data exchange is typically limited to a single, 
 ### Using Not Otherwise Enumerated Codes
 
 The *Not Otherwise Enumerated Codes*:
- - treatment-noa
- - payment-noa
- - operations-noa
+ - treatment-noe
+ - payment-noe
+ - operations-noe
 
 do not define the detailed POU, and the implementer must supply an additional, alternate code. The resource fragment below shows their use:
 
