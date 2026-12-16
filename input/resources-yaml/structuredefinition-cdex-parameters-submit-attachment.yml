@@ -10,7 +10,7 @@ status: active
 date: '2023-05-25'
 
 description: >-
-  The Parameters profile for Da Vinci [Submit Attachment Operation](OperationDefinition-submit-attachment.html)
+  This Parameters profile defines the structure of the parameters used in the Da Vinci [Submit Attachment Operation](OperationDefinition-submit-attachment.html). Refer to the Operation for the purpose and meaning of each parameter.
 
 kind: resource
 abstract: false

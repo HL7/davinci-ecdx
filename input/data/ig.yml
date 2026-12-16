@@ -257,7 +257,7 @@ definition:
       groupingId: AttachmentsProfiles
     - reference:
         reference: StructureDefinition/cdex-parameters-submit-attachment
-      description: The Parameters profile for Da Vinci [Submit Attachment Operation](OperationDefinition-submit-attachment.html)
+      description: This Parameters profile defines the structure of the parameters used in the Da Vinci [Submit Attachment Operation](OperationDefinition-submit-attachment.html). Refer to the Operation for the purpose and meaning of each parameter.
       exampleBoolean: false
       name: CDex Parameters Submit Attachment Profile
       groupingId: AttachmentsProfiles

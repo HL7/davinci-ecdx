@@ -30,13 +30,16 @@ The changes in this technical correction have been reviewed and commented upon b
 
 ##### Non-substantive
 
-7. **Applied**: (Correction) Clarify CDex Task Creation for PAS Solicited Attachments [FHIR-58526](https://jira.hl7.org/browse/FHIR-58526) See Changes:
+7. **Applied**: (Clarification) Clarify the source of Tracking Id. [FHIR-48435](https://jira.hl7.org/browse/FHIR-48435) See Changes:
+   - [Submit Attachment Operation](OperationDefinition-submit-attachment.html)
+   - [CDex Parameters Submit Attachment Profile](StructureDefinition-cdex-parameters-submit-attachment.html)
+8. **Applied**: (Correction) Clarify CDex Task Creation for PAS Solicited Attachments [FHIR-58526](https://jira.hl7.org/browse/FHIR-58526) See Changes:
    - [Requesting Attachments Using Attachments Codes](requesting-attachments-code.html#who-requests-the-information-and-who-creates-the-task)
    - [Requesting Attachments Using Questionnaires](requesting-attachments-questionnaire.html#who-requests-the-information-and-who-creates-the-task)
    - [Task Based Approach](task-based-approach.html#sequence-diagram)
-8. **Applied**: (Correction) Remove the informational guidance advertising future supplemental guides [FHIR-59822](https://jira.hl7.org/browse/FHIR-59822) [See Changes Here](index.html)
-9. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
-10. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
+9.  **Applied**: (Correction) Remove the informational guidance advertising future supplemental guides [FHIR-59822](https://jira.hl7.org/browse/FHIR-59822) [See Changes Here](index.html)
+10. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
+11. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
 {:start="7"}
 
 
