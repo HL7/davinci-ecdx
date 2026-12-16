@@ -302,7 +302,7 @@
       {
         "id": "Task.reasonReference",
         "path": "Task.reasonReference",
-        "comment": "Example targets would be HRex Coverage, PCDE Claim (for prior authorization) or a bare Claim resource for referencing an actual Claim.",
+        "comment": "Example targets would be a US Core Coverage, or a Claim resource for referencing an actual claim or prior authorization.",
         "requirements": "Indicates why the information request is occurring",
         "type": [
           {

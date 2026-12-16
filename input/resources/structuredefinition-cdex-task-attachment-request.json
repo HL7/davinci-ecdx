@@ -46,7 +46,7 @@
           {
             "key": "cdex-10",
             "severity": "warning",
-            "human": "If code = \"attachment-request-questionnaire\" and status = \"completed\", should have one or more \"QuestionnaireContext\" outputs referencing the QuestionnaireResponse.",
+            "human": "If code = \"attachment-request-questionnaire\" and status = \"completed\", should have a \"QuestionnaireContext\" output referencing the QuestionnaireResponse.",
             "expression": "(Task.code.coding.code.where($this='attachment-request-questionnaire').exists() and Task.status.where($this='completed').exists()) implies Task.output.type.coding.code.where($this='questionnaire-context').exists()"
           },
           {
