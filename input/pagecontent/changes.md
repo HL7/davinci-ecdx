@@ -24,17 +24,19 @@ The changes in this technical correction have been reviewed and commented upon b
 2. **Applied**: (Correction) Return `201 Created` instead of `200 OK` in response to a POST of Task. [FHIR-50211](https://jira.hl7.org/browse/FHIR-50211) [See Changes Here](task-based-approach.html#sequence-diagram)
 3. **Applied**: (Correction) Correct the guidance on when to use PAS or CDex for requesting prior authorization attachments. [FHIR-57448](https://jira.hl7.org/browse/FHIR-57448) [See Changes Here](burden-reduction.html)
 4. **Applied**: (Correction) Replace the misapplied additional binding on the attachment code element of the CDex Task Attachment Request and CDex Parameters Submit Attachment with a new grouped value set of LOINC attachment codes and X12 PWK01 Report Type Codes. [FHIR-57707](https://jira.hl7.org/browse/FHIR-57707) [See Changes Here](ValueSet-cdex-attachment-codes.html)
+5. **Applied**: (Correction) Replace "the Data Source/Responder" with "the Payer" for Signature verification failure. [FHIR-60234](https://jira.hl7.org/browse/FHIR-60234) [See Changes Here](sending-attachments.html#payer-requirements)
 {:start="2"}
 
 ##### Non-substantive
 
-5. **Applied**: (Correction) Clarify CDex Task Creation for PAS Solicited Attachments [FHIR-58526](https://jira.hl7.org/browse/FHIR-58526) See Changes:
+6. **Applied**: (Correction) Clarify CDex Task Creation for PAS Solicited Attachments [FHIR-58526](https://jira.hl7.org/browse/FHIR-58526) See Changes:
    - [Requesting Attachments Using Attachments Codes](requesting-attachments-code.html#who-requests-the-information-and-who-creates-the-task)
    - [Requesting Attachments Using Questionnaires](requesting-attachments-questionnaire.html#who-requests-the-information-and-who-creates-the-task)
    - [Task Based Approach](task-based-approach.html#sequence-diagram)
-6. **Applied**: (Correction) Remove the informational guidance advertising future supplemental guides [FHIR-59822](https://jira.hl7.org/browse/FHIR-59822) [See Changes Here](index.html)
-7. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
-8. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
+7. **Applied**: (Correction) Remove the informational guidance advertising future supplemental guides [FHIR-59822](https://jira.hl7.org/browse/FHIR-59822) [See Changes Here](index.html)
+8. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
+9. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
+{:start="6"}
 
 
 

@@ -85,7 +85,7 @@ Some data consumers may require that the data they receive be signed. When signa
   1. *all* attachments
   2. or *only* for attachments where the attachment request communicates the signature requirement using the `Task.input` "signature" input parameter.
 - The Payer/Requester follows the documentation on the [Signatures] page to validate signatures.
-  - If the signatures fail verification when processing the [`$submit-attachment`] operation, the Data Source/Responder **SHALL** return an HTTP `400 Bad Request` *and* an OperationOutcome declaring that the signature was invalid.
+  - If the signatures fail verification when processing the [`$submit-attachment`] operation, the Payer **SHALL** return an HTTP `400 Bad Request` *and* an OperationOutcome declaring that the signature was invalid.
 
 #### Provider Requirements
 
