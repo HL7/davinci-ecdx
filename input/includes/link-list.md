@@ -62,11 +62,11 @@
 [Signatures]: signatures.html
 [Security and Privacy]: security.html
 [Requesting Exchange using Task]: {{site.data.fhir.ver.hrex}}/exchanging-request.html#task
-[Exchanging with polling]: https://hl7.fhir.org/exchanging-polling.html
-[Exchanging with FHIR Subscription]: https://hl7.fhir.org/exchanging-subscription.html
+[Exchanging with polling]: https://hl7.org/fhir/exchanging-polling.html
+[Exchanging with FHIR Subscription]: https://hl7.org/fhir/exchanging-subscription.html
 [Background on FHIR]: {{site.data.fhir.ver.hrex}}/fhir.html
 [Conformance Expectations]: {{site.data.fhir.ver.hrex}}/conformance.html
-[Subscription Capabilities]: https://hl7.fhir.org/exchanging.html
+[Subscription Capabilities]: https://hl7.org/fhir/exchanging.html
 [Bulk Data Access IG]: http://hl7.org/fhir/uv/bulkdata/index.html
 [Clinical Data ExchangeSupplemental Guides]: https://confluence.hl7.org/display/DVP/Clinical+Data+Exchange-+Supplemental+Guide?src=contextnavpagetreemode
 [FHIR SMART v2 (Granular Controls)]: https://confluence.hl7.org/pages/viewpage.action?pageId=97479739
