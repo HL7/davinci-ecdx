@@ -178,7 +178,7 @@ When signatures are required, the Data Consumer must use a [FHIR RESTful search]
 This example is the same as Scenario 1 above, except it includes a digital signature. See the [Signatures] page for a detailed explanation of how the signature was created and verified.
 
 **Preconditions and Assumptions:**
-- In addition to the Scenario 1 assumptions above, Payer A pre-negotiated with Provider B that direct query responses require digital signatures.
+- In addition to the Scenario 1 assumptions above, Payer A pre-negotiated with Provider C that direct query responses require digital signatures.
 
 `GET [base]/Condition?patient=[FHIR id]&clinical-status=active,recurrence,remission`
 
