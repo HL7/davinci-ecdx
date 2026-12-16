@@ -48,7 +48,7 @@ Location: http://example.org/FHIR/Task/cdex-task-example8/_history/1
 
 ~~~
 
-GET [base]Task/cdex-task-example8
+GET [base]/Task/cdex-task-example8
 
 ~~~
 

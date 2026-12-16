@@ -10,7 +10,7 @@ This operation is done once. To unsubscribe, the Payer deletes the Subscription 
 
 ~~~
 
-Post [base]/Subscription
+POST [base]/Subscription
 
 ~~~
 
@@ -103,7 +103,7 @@ When the task status is "completed", it triggers a notification to the Payer. As
 
 ~~~
 
-Post http://example.org/FHIR/Payer/cdex-task-watch
+POST http://example.org/FHIR/Payer/cdex-task-watch
 
 ~~~
 
@@ -127,7 +127,7 @@ Fetch the Task using the Task id returned in the subscription notification in st
 
 ~~~
 
-GET [base]Task/cdex-task-example2
+GET [base]/Task/cdex-task-example2
 
 ~~~
 
@@ -157,7 +157,7 @@ Fetch the resources referenced in the `Task.output` from the Task returned in st
 
 ~~~
 
-GET [base]Bundle/cdex-searchbundle-scenario1-example
+GET [base]/Bundle/cdex-searchbundle-scenario1-example
 
 ~~~
 

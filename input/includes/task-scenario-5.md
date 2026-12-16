@@ -63,7 +63,7 @@ Location: http://example.org/FHIR/Task/cdex-task-example12/_history/1
 
 ~~~
 
-GET [base]CommunicationRequest/cdex-task-inline-communicationrequest-example1
+GET [base]/CommunicationRequest/cdex-task-inline-communicationrequest-example1
 
 ~~~
 
@@ -119,7 +119,7 @@ GET Task/cdex-task-example12
 
 ~~~
 
-GET [base]Condition/858
+GET [base]/Condition/858
 
 ~~~
 

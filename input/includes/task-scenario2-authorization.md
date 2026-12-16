@@ -36,7 +36,7 @@ Location: http://example.org/FHIR/Task/cdex-example1-query-completed/_history/1
 
 **Request from Referring Provider**
 ~~~
-GET [base]CommunicationRequest/cdex-example1-authorization
+GET [base]/CommunicationRequest/cdex-example1-authorization
 ~~~
 
 {% include request-headers.md %}
@@ -70,7 +70,7 @@ GET Task/cdex-example1-query-completed
 
 **Request**
 ~~~
-GET [base]Condition/858
+GET [base]/Condition/858
 ~~~
 
 {% include request-headers.md %}

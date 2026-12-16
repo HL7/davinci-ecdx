@@ -75,7 +75,7 @@ GET Task/cdex-task-example2
 
 ~~~
 
-GET [base]Bundle/cdex-searchbundle-scenario1-example
+GET [base]/Bundle/cdex-searchbundle-scenario1-example
 
 ~~~
 

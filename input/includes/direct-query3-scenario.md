@@ -34,7 +34,7 @@ Content-Type: application/fhir+json;charset=utf-8
 
 **Request**
 ~~~
-GET [base]/Binary/cdex-example-progressnote`
+GET [base]/Binary/cdex-example-progressnote
 ~~~
 
 **Request Headers**

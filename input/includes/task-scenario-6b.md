@@ -76,7 +76,7 @@ GET Task/cdex-task-example16
 
 ~~~
 
-GET [base]Bundle/858p
+GET [base]/Bundle/858p
 
 ~~~
 

@@ -79,7 +79,7 @@ GET Task/cdex-task-example14
 
 ~~~
 
-GET [base]Condition/858
+GET [base]/Condition/858
 
 ~~~
 
@@ -104,7 +104,7 @@ GET [base]Condition/858
 
 ~~~
 
-GET [base]Provenance/858
+GET [base]/Provenance/858
 
 ~~~
 

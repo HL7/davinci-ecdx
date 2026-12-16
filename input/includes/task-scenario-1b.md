@@ -71,7 +71,7 @@ GET Task/cdex-task-example5
 
 ~~~
 
-GET [base]Condition/858
+GET [base]/Condition/858
 
 ~~~
 

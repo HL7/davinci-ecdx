@@ -87,7 +87,7 @@ Location: http://example.org/FHIR/Task/cdex-task-example22/_history/1
 
 ~~~
 
-GET http://example.org/FHIR/Questionnare/cdex-questionnaire-example1
+GET http://example.org/FHIR/Questionnaire/cdex-questionnaire-example1
 
 ~~~
 
@@ -100,7 +100,7 @@ HTTP/1.1 200 OK
 
 Server: CDEX Example Provider Server
 
-Location: http://example.org/FHIR/Questionnare/cdex-questionnaire-example1
+Location: http://example.org/FHIR/Questionnaire/cdex-questionnaire-example1
 
 ...(other headers)
 
