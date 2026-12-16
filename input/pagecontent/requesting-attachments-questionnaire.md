@@ -142,7 +142,7 @@ The following data elements are used to verify the patient's identity. (This gui
 The Payer communicates the provider ID as either a unique organization/location identifier (e.g., Type 2 NPI), unique provider identifier (e.g., Type 1 NPI), or both in a *contained* PractitionerRole resource using the [CDex PractitionerRole Profile]. This contained PractitionerRole is referenced in `Task.owner.reference` using a fixed reference value of "#practitionerrole".
 
 ~~~
-{% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=37 count=15 linenumber=true rel=true %}
+{% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=37 count=16 linenumber=true rel=true %}
 ~~~
 
 ##### Supplying the Tracking ID
@@ -169,7 +169,7 @@ convey the task status and the intent of the request.  The `Task.status` value o
 
 ##### Task *code* Element
 
-The `Task.code` communicates that the Payer is requesting attachments for a claim or prior authorization using a code or data request questionnaire. If the code is "attachment-request-code", the provider system returns attachment(s) identified by the attachment code(s) in the "code" input parameter. If the code is "attachment-request-questionnaire", as it is in this scenario, the provider system uses Documentation Templates and Rules (DTR) to complete the Questionnaire referenced in the "questionnaire" input parameter. The provider system uses the $submit-attachment operation to return the information to the endpoint provided in the `Task.input` "payer-url" parameter.
+The `Task.code` communicates that the Payer is requesting attachments for a claim or prior authorization using a code or data request questionnaire. If the code is "attachment-request-code", the provider system returns attachment(s) identified by the attachment code(s) in the "AttachmentsNeeded" input parameter. If the code is "attachment-request-questionnaire", as it is in this scenario, the provider system uses Documentation Templates and Rules (DTR) to complete the Questionnaire referenced in the "QuestionnaireContext" input parameter. The provider system uses the $submit-attachment operation to return the information to the endpoint provided in the `Task.input` "payer-url" parameter.
 
 ~~~
 {% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=67 count=7 linenumber=true rel=true %}
@@ -205,7 +205,7 @@ The Task communicates whether the attachments are for a claim or prior authoriza
 {: .grid}
 
 ~~~
-{% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=88 count=16 linenumber=true rel=true %}
+{% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=88 count=14 linenumber=true rel=true %}
 ~~~
 
 ##### Attachment Due Date
@@ -218,7 +218,7 @@ The Payer communicates the due date for submitting the attachment in the `Task.r
 
 ##### Using Questionnaire to Communicate What Attachments Data is Needed
 
-In this scenario, the Payer supplies the URL of a questionnaire (FHIR Questionnaire) to communicate what attachments-related data is needed. They may also provide the *line item numbers* to match the attachment to a line item in the claim or prior authorization.  This information is represented in the "questionnaire" `Task.input` element. The Provider launches the Documentation Templates and Rules (DTR) application to complete the Questionnaire. The code snippet below contains a URL to a Home Oxygen Therapy Questionnaire.
+In this scenario, the Payer supplies the URL of a questionnaire (FHIR Questionnaire) to communicate what attachments-related data is needed. They may also provide the *line item numbers* to match the attachment to a line item in the claim or prior authorization.  This information is represented in the "QuestionnaireContext" `Task.input` element. The Provider launches the Documentation Templates and Rules (DTR) application to complete the Questionnaire. The code snippet below contains a URL to a Home Oxygen Therapy Questionnaire.
 
 ~~~
 {% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=107 count=13 linenumber=true rel=true %}
@@ -239,7 +239,7 @@ The Payer supplies the URL endpoint in the `Task.input` "payer-url" parameter. T
 <!-- If no URL endpoint is supplied, the attachments are provided either as references or contained Task resources, and the requester needs to poll/subscribe to the Task to retrieve when done. -->
 
 ~~~
-{% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=120 count=11 linenumber=true rel=true %}
+{% include_relative includelines filename='Task-cdex-task-inline-example22.json' start=120 count=9 linenumber=true rel=true %}
 ~~~
 
 <!-- {% raw %} ##### Date of Service for the Claim
@@ -367,7 +367,7 @@ The TrackingId parameter represents the identifier that ties the attachments to 
 {:.grid}
 
 ~~~
-{% include_relative includelines filename='Parameters-cdex-parameters-example5.json' start=3 count=11 linenumber=true rel=true %}
+{% include_relative includelines filename='Parameters-cdex-parameters-example5.json' start=3 count=10 linenumber=true rel=true %}
 ~~~   
 
 ##### Identifying the Payer, Provider, Organization, and Patient
@@ -383,7 +383,7 @@ As documented above, the Payer uses business identifiers to identify itself, the
 {:.grid}
 
 ~~~
-{% include_relative includelines filename='Parameters-cdex-parameters-example5.json' start=14 count=28 linenumber=true rel=true %}
+{% include_relative includelines filename='Parameters-cdex-parameters-example5.json' start=13 count=28 linenumber=true rel=true %}
 ~~~ 
 
 
@@ -408,12 +408,12 @@ The completed QuestionnaireResponse and line item numbers are communicated as "A
 
 |Data Element|CDex Task Attachment Request Profile Element|CDex $submit-attachment Parameter|
 |---|---|---|
-|line item(s)|"code" Task.input.extension|Attachment.LineItem|
+|line item(s)|"QuestionnaireContext" Task.input.extension|Attachment.LineItem|
 |QuestionnaireResponse|-|Attachment.Content|
 {:.grid}
 
 ~~~
-{% include_relative includelines filename='Parameters-cdex-parameters-example5.json' start=42 count=69 linenumber=true rel=true %}
+{% include_relative includelines filename='Parameters-cdex-parameters-example5.json' start=41 count=57 linenumber=true rel=true %}
 ~~~
 
 
