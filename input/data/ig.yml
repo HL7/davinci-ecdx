@@ -211,7 +211,7 @@ definition:
         - A `Task.owner`.reference element that is fixed to "\#practitionerrole" - a reference to the contained PractitionerRole Resource that represents the Provider ID.
         - A `Task.for`.reference element that is fixed to "\#patient" - a reference to the contained Patient Resource that represents patient demographic data.
         - A `Task.reasonCode` to communicate whether the attachments are for a claim or prior authorization.
-        - A `Task.reasonReference`.reference referencing the claim or prior authorization ID (business Identifier).
+        - A `Task.reasonReference`.identifier representing the claim or prior authorization ID (business identifier).
         - A "PayerUrl" `Task.input` element representing the Payer endpoint URL the provider uses when submitting attachments with the [`$submit-attachment`](OperationDefinition-submit-attachment.html) operation.
 
         It constrains the following elements to be [*must support*](attachments-conformance.html#cdex-must-support-definition) (min=0):
