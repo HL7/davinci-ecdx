@@ -40,6 +40,7 @@ sender:
   identifier:
     system: http://hl7.org/fhir/sid/us-npi
     value: '9941339100'
+  display: Referring Provider
 status: active
 subject:
   identifier:
