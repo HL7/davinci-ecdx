@@ -87,7 +87,7 @@ differential:
 
     - id: Patient.birthDate
       path: Patient.birthDate
-      min: 1
+      min: 0
       mustSupport: true     
 
 
