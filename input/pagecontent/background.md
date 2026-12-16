@@ -159,9 +159,9 @@ The CDex Data Source (i.e., the Provider) uses the [`$submit-attachment`] operat
 ###### Decision Tree
 
 - Push? - **Yes** - It was presumed that the CDex Data Source would *push* the clinical data to the CDex Data Consumer.
-- Configured by consumer? - **No** - It was presumed that the CDex Data Consumer would share all the clinical data for all transactions.
+- Configured by consumer? - **No** - It was presumed that the CDex Data Source would share all the clinical data for all transactions.
 - Direct Connection? - **Yes** - It was presumed that CDex Data Source systems could connect directly with the CDex Data Consumer system.
-- Data source directs consumer persistence? - **No** - It was presumed that the CDex Data Consumer is unaware of the existing data and would share all the clinical data for all transactions.
+- Data source directs consumer persistence? - **No** - It was presumed that the CDex Data Source is unaware of the existing data and would share all the clinical data for all transactions.
 - Is message-like? - **No** - It was presumed that there is no need for explicit support for routing and that Operations are a lighter-weight solution.
 
 ##### Requesting Attachments Using Task
