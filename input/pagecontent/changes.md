@@ -21,37 +21,38 @@ The changes in this technical correction have been reviewed and commented upon b
 2. **Applied**: (Correction) Correct the Task-based Conformance page and Data Source Server CapabilityStatement. [FHIR-60241](https://jira.hl7.org/browse/FHIR-60241) See Changes:
    - [Conforming to CDex Task Based Approach](task-based-conformance.html)
    - [Data Source Server CapabilityStatement](CapabilityStatement-data-source-server.html)
+3. **Applied**: (Correction) Replace the PAS `extension-paLineNumber`, which PAS 2.2 removed, with `extension-serviceLineNumber` on the CDex Task Attachment Request Profile. [FHIR-60326](https://jira.hl7.org/browse/FHIR-60326) [See Changes Here](StructureDefinition-cdex-task-attachment-request.html)
 
 ##### Compatible, substantive
 
-3. **Applied**: (Correction) Return `201 Created` instead of `200 OK` in response to a POST of Task. [FHIR-50211](https://jira.hl7.org/browse/FHIR-50211) [See Changes Here](task-based-approach.html#sequence-diagram)
-4. **Applied**: (Correction) Correct the guidance on when to use PAS or CDex for requesting prior authorization attachments. [FHIR-57448](https://jira.hl7.org/browse/FHIR-57448) [See Changes Here](burden-reduction.html)
-5. **Applied**: (Correction) Replace the misapplied additional binding on the attachment code element of the CDex Task Attachment Request and CDex Parameters Submit Attachment with a new grouped value set of LOINC attachment codes and X12 PWK01 Report Type Codes. [FHIR-57707](https://jira.hl7.org/browse/FHIR-57707) [See Changes Here](ValueSet-cdex-attachment-codes.html)
-6. **Applied**: (Correction) Change "shall" to **SHALL** for Data Sources translating business agreements into SMART App Launch scopes. [FHIR-57791](https://jira.hl7.org/browse/FHIR-57791) [See Changes Here](security.html#general-considerations)
-7. **Applied**: (Correction) Replace "the Data Source/Responder" with "the Payer" for Signature verification failure. [FHIR-60234](https://jira.hl7.org/browse/FHIR-60234) [See Changes Here](sending-attachments.html#payer-requirements)
-{:start="3"}
+4. **Applied**: (Correction) Return `201 Created` instead of `200 OK` in response to a POST of Task. [FHIR-50211](https://jira.hl7.org/browse/FHIR-50211) [See Changes Here](task-based-approach.html#sequence-diagram)
+5. **Applied**: (Correction) Correct the guidance on when to use PAS or CDex for requesting prior authorization attachments. [FHIR-57448](https://jira.hl7.org/browse/FHIR-57448) [See Changes Here](burden-reduction.html)
+6. **Applied**: (Correction) Replace the misapplied additional binding on the attachment code element of the CDex Task Attachment Request and CDex Parameters Submit Attachment with a new grouped value set of LOINC attachment codes and X12 PWK01 Report Type Codes. [FHIR-57707](https://jira.hl7.org/browse/FHIR-57707) [See Changes Here](ValueSet-cdex-attachment-codes.html)
+7. **Applied**: (Correction) Change "shall" to **SHALL** for Data Sources translating business agreements into SMART App Launch scopes. [FHIR-57791](https://jira.hl7.org/browse/FHIR-57791) [See Changes Here](security.html#general-considerations)
+8. **Applied**: (Correction) Replace "the Data Source/Responder" with "the Payer" for Signature verification failure. [FHIR-60234](https://jira.hl7.org/browse/FHIR-60234) [See Changes Here](sending-attachments.html#payer-requirements)
+{:start="4"}
 
 ##### Non-substantive
 
-8. **Applied**: (Clarification) Update the section "Requesting Attachments Background". [FHIR-48407](https://jira.hl7.org/browse/FHIR-48407) [See Changes Here](requesting-attachments-code.html#requesting-attachments-background)
-9. **Applied**: (Clarification) Clarify the source of Tracking Id. [FHIR-48435](https://jira.hl7.org/browse/FHIR-48435) See Changes:
+9. **Applied**: (Clarification) Update the section "Requesting Attachments Background". [FHIR-48407](https://jira.hl7.org/browse/FHIR-48407) [See Changes Here](requesting-attachments-code.html#requesting-attachments-background)
+10. **Applied**: (Clarification) Clarify the source of Tracking Id. [FHIR-48435](https://jira.hl7.org/browse/FHIR-48435) See Changes:
    - [Submit Attachment Operation](OperationDefinition-submit-attachment.html)
    - [CDex Parameters Submit Attachment Profile](StructureDefinition-cdex-parameters-submit-attachment.html)
-10. **Applied**: (Correction) Clarify CDex Task Creation for PAS Solicited Attachments [FHIR-58526](https://jira.hl7.org/browse/FHIR-58526) See Changes:
+11. **Applied**: (Correction) Clarify CDex Task Creation for PAS Solicited Attachments [FHIR-58526](https://jira.hl7.org/browse/FHIR-58526) See Changes:
    - [Requesting Attachments Using Attachments Codes](requesting-attachments-code.html#who-requests-the-information-and-who-creates-the-task)
    - [Requesting Attachments Using Questionnaires](requesting-attachments-questionnaire.html#who-requests-the-information-and-who-creates-the-task)
    - [Task Based Approach](task-based-approach.html#sequence-diagram)
-11. **Applied**: (Correction) Remove the informational guidance advertising future supplemental guides [FHIR-59822](https://jira.hl7.org/browse/FHIR-59822) [See Changes Here](index.html)
-12. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
-13. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
-14. **Applied**: (Correction) Align the $submit-attachment parameters table on the Attachments Conformance page with the OperationDefinition. [FHIR-60236](https://jira.hl7.org/browse/FHIR-60236) [See Changes Here](attachments-conformance.html#submit-attachment-parameters-for-sending-attachments)
-15. **Applied**: (Correction) Make the Direct Query Scenario 3 example a Progress note PDF, matching the scenario. [FHIR-60242](https://jira.hl7.org/browse/FHIR-60242) [See Changes Here](direct-query.html#scenario-3)
-16. **Applied**: (Correction) Correct Subscription Topic discovery details. [FHIR-60243](https://jira.hl7.org/browse/FHIR-60243) [See Changes Here](task-based-approach.html#subscription)
-17. **Applied**: (Correction) Replace the unvalidated inline examples with validated examples. [FHIR-60324](https://jira.hl7.org/browse/FHIR-60324) See Changes:
+12. **Applied**: (Correction) Remove the informational guidance advertising future supplemental guides [FHIR-59822](https://jira.hl7.org/browse/FHIR-59822) [See Changes Here](index.html)
+13. **Applied**: (Correction) Copy-editing changes to correct typos and grammar [FHIR-60014](https://jira.hl7.org/browse/FHIR-60014)
+14. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
+15. **Applied**: (Correction) Align the $submit-attachment parameters table on the Attachments Conformance page with the OperationDefinition. [FHIR-60236](https://jira.hl7.org/browse/FHIR-60236) [See Changes Here](attachments-conformance.html#submit-attachment-parameters-for-sending-attachments)
+16. **Applied**: (Correction) Make the Direct Query Scenario 3 example a Progress note PDF, matching the scenario. [FHIR-60242](https://jira.hl7.org/browse/FHIR-60242) [See Changes Here](direct-query.html#scenario-3)
+17. **Applied**: (Correction) Correct Subscription Topic discovery details. [FHIR-60243](https://jira.hl7.org/browse/FHIR-60243) [See Changes Here](task-based-approach.html#subscription)
+18. **Applied**: (Correction) Replace the unvalidated inline examples with validated examples. [FHIR-60324](https://jira.hl7.org/browse/FHIR-60324) See Changes:
    - [Requesting Attachments Using Questionnaires: DTR App Updates Task](requesting-attachments-questionnaire.html#dtr-app-updates-task)
    - [Requesting Attachments Using Questionnaires: Complete Solicited Attachment Transaction](requesting-attachments-questionnaire.html#complete-solicited-attachment-transaction)
    - [Task Based Approach: Example of Requesting Data Using a FHIR Questionnaire](task-based-approach.html#example-of-requesting-data-using-a-fhir-questionnaire)
-{:start="8"}
+{:start="9"}
 
 
 

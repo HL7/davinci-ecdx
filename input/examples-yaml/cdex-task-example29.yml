@@ -99,8 +99,8 @@ input:
     - system: http://hl7.org/fhir/us/davinci-pas/CodeSystem/PASTempCodes
       code: questionnaire-context
   extension:
-  - url: http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-paLineNumber
-    valueInteger: 1
+  - url: http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-serviceLineNumber
+    valuePositiveInt: 1
   valueCanonical: http://example.org/cdex-questionnaire-example2
 - type:
     coding:

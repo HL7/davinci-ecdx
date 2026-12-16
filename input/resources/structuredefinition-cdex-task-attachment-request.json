@@ -427,7 +427,7 @@
       {
         "id": "Task.input:AttachmentsNeeded.extension.url",
         "path": "Task.input.extension.url",
-        "fixedUri": "http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-paLineNumber",
+        "fixedUri": "http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-serviceLineNumber",
         "mustSupport": true
       },
       {
@@ -436,7 +436,7 @@
         "min": 1,
         "type": [
           {
-            "code": "integer"
+            "code": "positiveInt"
           }
         ],
         "mustSupport": true
@@ -485,7 +485,7 @@
       {
         "id": "Task.input:QuestionnaireContext.extension.url",
         "path": "Task.input.extension.url",
-        "fixedUri": "http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-paLineNumber",
+        "fixedUri": "http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-serviceLineNumber",
         "mustSupport": true
       },
       {
@@ -494,7 +494,7 @@
         "min": 1,
         "type": [
           {
-            "code": "integer"
+            "code": "positiveInt"
           }
         ],
         "mustSupport": true
