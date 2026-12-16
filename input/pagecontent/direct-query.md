@@ -41,7 +41,7 @@ In addition to using a patient business identifier such as an MRN or Member ID, 
 
 - [Patient Matching]
 - [Guidance on Identity Assurance]
-</div><!-- bg-info"-->
+</div><!-- bg-info -->
 
 
 
