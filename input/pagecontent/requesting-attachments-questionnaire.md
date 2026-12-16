@@ -125,7 +125,8 @@ The following data elements are used to verify the patient's identity. (This gui
 
 |Data|CDex Patient Demographics Profile|
 |---|---|
-|Member ID or Patient Account No.*|`Patient.identifier`|
+|Member ID|`Patient.identifier:mb`|
+|Patient Account No. (optional)*|`Patient.identifier:pat`|
 |Patient Name|`Patient.name`|
 |Patient DOB (optional)|`Patient.birthDate`|
 {: .grid}
@@ -187,7 +188,7 @@ As discussed above, the patient ID is in the contained Patient resource, referen
 |---|---|
 |payer ID|`Task.requester.identifier`|
 |provider ID|(contained)PractitionerRole.practitioner. identifier or PractitionerRole.Organization.identifier|
-|patient member ID or Patient Account No|(contained)Patient.identifier|
+|patient member ID and (optional) Patient Account No|(contained)Patient.identifier|
 {: .grid}
 
 ~~~
