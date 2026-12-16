@@ -464,4 +464,4 @@ GET [base]/QuestionnaireResponse/cdex-questionnaireresponse-example1
 
 ~~~
 
-####  [Rendered QuestionnaireResponse](http://hl7.org/fhir/us/davinci-cdex/STU2/QuestionnaireResponse-cdex-questionnaireresponse-example1.html)
+####  [Rendered QuestionnaireResponse](QuestionnaireResponse-cdex-questionnaireresponse-example1.html)
