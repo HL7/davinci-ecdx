@@ -177,7 +177,7 @@ PUT [base]/Task/cdex-task-example22
 
 ~~~
 
-{% include cdex-task-inline-example22-updated.json %}
+{% capture task22updated %}{% include_relative Task-cdex-task-inline-example22-updated.json %}{% endcapture %}{{ task22updated | replace: 'cdex-task-inline-example22-updated', 'cdex-task-example22' }}
 
 ~~~
 

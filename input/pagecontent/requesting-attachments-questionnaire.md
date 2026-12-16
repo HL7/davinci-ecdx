@@ -328,7 +328,7 @@ PUT [base]/Task/cdex-task-example22
 **Request Body**
 
 ~~~
-{% include_relative includelines filename='cdex-task-inline-example22-updated.json' start="0,202" count="3,15" linenumber=true %}
+{% capture task22updatedfrag %}{% include_relative includelines filename='Task-cdex-task-inline-example22-updated.json' start="0,152" count="3,11" linenumber=true rel=true %}{% endcapture %}{{ task22updatedfrag | replace: 'cdex-task-inline-example22-updated', 'cdex-task-example22' }}
 ~~~
 
 

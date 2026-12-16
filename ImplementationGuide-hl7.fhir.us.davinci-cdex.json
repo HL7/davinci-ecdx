@@ -988,10 +988,37 @@
       },
       {
         "reference": {
+          "reference": "Task/cdex-task-inline-example22-updated"
+        },
+        "description": "Task example 22 after the DTR app updates `Task.output` to reference the completed QuestionnaireResponse. Used inline in the [requesting attachments using questionnaire transaction](requesting-attachments-questionnaire.html#complete-solicited-attachment-transaction) and Solicited Attachment Scenario 2, where it is shown with the id `cdex-task-example22`.",
+        "name": "CDex Inline Task Example 22 Updated",
+        "exampleCanonical": "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-attachment-request",
+        "groupingId": "InlineExamples"
+      },
+      {
+        "reference": {
           "reference": "Task/cdex-task-inline-example26"
         },
         "description": "Task example used to create inline task based scenarios [using questionnaire as task input](task-based-approach.html#using-questionnaire-as-task-input)",
         "name": "CDex Inline Task Example 26",
+        "exampleCanonical": "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-data-request",
+        "groupingId": "InlineExamples"
+      },
+      {
+        "reference": {
+          "reference": "Task/cdex-task-inline-example26-updated"
+        },
+        "description": "Task example 26 after the DTR app updates `Task.output` to reference the completed QuestionnaireResponse. Used inline in the task based scenario [using questionnaire as task input](task-based-approach.html#using-questionnaire-as-task-input), where it is shown with the id `cdex-task-example26`.",
+        "name": "CDex Inline Task Example 26 Updated",
+        "exampleCanonical": "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-data-request",
+        "groupingId": "InlineExamples"
+      },
+      {
+        "reference": {
+          "reference": "Task/cdex-task-inline-example26-completed"
+        },
+        "description": "Task example 26 after the EHR sets the status to completed. Used inline in the task based scenario [using questionnaire as task input](task-based-approach.html#using-questionnaire-as-task-input), where it is shown with the id `cdex-task-example26`.",
+        "name": "CDex Inline Task Example 26 Completed",
         "exampleCanonical": "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-data-request",
         "groupingId": "InlineExamples"
       },
@@ -1383,7 +1410,19 @@
       },
       {
         "code": "no-narrative",
+        "value": "Task/cdex-task-inline-example22-updated"
+      },
+      {
+        "code": "no-narrative",
         "value": "Task/cdex-task-inline-example26"
+      },
+      {
+        "code": "no-narrative",
+        "value": "Task/cdex-task-inline-example26-updated"
+      },
+      {
+        "code": "no-narrative",
+        "value": "Task/cdex-task-inline-example26-completed"
       },
       {
         "code": "no-narrative",

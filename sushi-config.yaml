@@ -265,8 +265,11 @@ groups:
       - Task/cdex-task-inline-example15
       - Task/cdex-task-inline-example17
       - Task/cdex-task-inline-example19
-      - Task/cdex-task-inline-example22 # updated version of 26 are inline in scenario 10 and not validated
-      - Task/cdex-task-inline-example26  # updated version of 26 are inline in scenario 10 and not validated
+      - Task/cdex-task-inline-example22
+      - Task/cdex-task-inline-example22-updated
+      - Task/cdex-task-inline-example26
+      - Task/cdex-task-inline-example26-updated
+      - Task/cdex-task-inline-example26-completed
       - Subscription/cdex-task-inline-scenario1-subscription-requested
       - Subscription/cdex-task-inline-scenario1-subscription-active
       - Bundle/cdex-task-inline-scenario1-subscription-notification
@@ -405,7 +408,10 @@ parameters:
     - Task/cdex-task-inline-example6
     - Task/cdex-task-inline-example21
     - Task/cdex-task-inline-example22
+    - Task/cdex-task-inline-example22-updated
     - Task/cdex-task-inline-example26
+    - Task/cdex-task-inline-example26-updated
+    - Task/cdex-task-inline-example26-completed
     - Task/cdex-task-inline-example10
     - Task/cdex-task-inline-example11
     - Task/cdex-task-inline-example13

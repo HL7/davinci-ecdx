@@ -80,7 +80,10 @@
 [cdex-task-inline-example17]: Task-cdex-task-inline-example17.html
 [cdex-task-inline-example19]: Task-cdex-task-inline-example19.html
 [cdex-task-inline-example22]: Task-cdex-task-inline-example22.html
+[cdex-task-inline-example22-updated]: Task-cdex-task-inline-example22-updated.html
 [cdex-task-inline-example26]: Task-cdex-task-inline-example26.html
+[cdex-task-inline-example26-updated]: Task-cdex-task-inline-example26-updated.html
+[cdex-task-inline-example26-completed]: Task-cdex-task-inline-example26-completed.html
 [cdex-task-inline-scenario1-subscription-requested]: Subscription-cdex-task-inline-scenario1-subscription-requested.html
 [cdex-task-inline-scenario1-subscription-active]: Subscription-cdex-task-inline-scenario1-subscription-active.html
 [cdex-task-inline-scenario1-subscription-notification]: Bundle-cdex-task-inline-scenario1-subscription-notification.html
