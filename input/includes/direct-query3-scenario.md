@@ -3,7 +3,7 @@
 
 **Request**
 ~~~
-GET [base]/DocumentReference?patient=06e1f0dd-5fbe-4480-9bb4-6b54ec02d31b&type=34117-2&_sort=-period&_count=1`
+GET [base]/DocumentReference?patient=06e1f0dd-5fbe-4480-9bb4-6b54ec02d31b&type=11506-3&_sort=-period&_count=1`
 ~~~
 
 **Request Headers**
@@ -34,7 +34,7 @@ Content-Type: application/fhir+json;charset=utf-8
 
 **Request**
 ~~~
-GET [base]/Binary/cdex-example-hpnote`
+GET [base]/Binary/cdex-example-progressnote`
 ~~~
 
 **Request Headers**

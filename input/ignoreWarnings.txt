@@ -121,7 +121,7 @@ This IG is version 4.0.1, while the IG 'hl7.fhir.uv.subscriptions-backport.r4' i
 
 %No definition could be found for URL value 'http://hapi.fhir.org/baseR4/%
 No definition could be found for URL value 'urn:oid:1.3.6.1.4.1.22812.4.111.0.4.1.2.1'
-No definition could be found for URL value '/Binary/cdex-example-hpnote'
+No definition could be found for URL value '/Binary/cdex-example-progressnote'
 
 # 26. === X12 Code Systems are referenced in the guide but not freely available due to intellectual property (IP) issues. The validator now reports the unresolvable code system as an unresolved URL value as well. ===
 
