@@ -969,7 +969,7 @@ print(dumps(document_bundle, indent=2))
 
 ### Receiver/Verifier Steps
 
-**1. Remove the `Bundle.signature` element from the Search Bundle resource**
+**1. Remove the `Bundle.signature` element from the Bundle resource**
 
 - For this example using the python dictionary object from above, but in real life, it would be contained and/or Referenced by TASK over-the-wire. Therefore it would need to be 'decontained' and/or fetched and stored in order to perform these next steps.
 
