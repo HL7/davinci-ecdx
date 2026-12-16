@@ -94,7 +94,7 @@ In this scenario, a Provider creates a prior authorization and sends it to the P
 In addition to the information needed to submit and associate the attachments to the prior authorization successfully, the Payer supplies the following details about what information is necessary to complete the adjudication of the prior authorization:
 
 - A link to the Questionnaire(s)
-- Line numbers on the claim the requested attachment(s) are for
+- Line numbers on the prior authorization the requested attachment(s) are for
 - The specific purpose of use (POU) for the request
 
 The table below summarizes the mapping between the CDex Task Attachment Request Profile elements and the [`$submit-attachment`] parameters:
