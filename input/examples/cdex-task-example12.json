@@ -86,7 +86,7 @@
           }
         ]
       },
-      "valueString": "Condition?patient=cdex-example-patient&clinical-status=active"
+      "valueString": "Condition?patient=cdex-example-patient&clinical-status=active,recurrence,remission"
     },
     {
       "type": {
