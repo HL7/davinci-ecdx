@@ -60,7 +60,7 @@ input:
     coding:
     - system: http://hl7.org/fhir/us/davinci-hrex/CodeSystem/hrex-temp
       code: data-query
-  valueString: Condition?patient=[reference]&clinical-status=active,recurrance,remission&_revinclude=Provenance:target
+  valueString: Condition?patient=[reference]&clinical-status=active,recurrence,remission&_revinclude=Provenance:target
 - type:
     coding:
     - system: http://hl7.org/fhir/us/davinci-cdex/CodeSystem/cdex-temp

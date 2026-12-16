@@ -1,7 +1,7 @@
 
 **Request**
 ~~~
-GET [base]/Condition?patient=06e1f0dd-5fbe-4480-9bb4-6b54ec02d31b&clinical-status=active,recurrance,remission&_revinclude=Provenance:target
+GET [base]/Condition?patient=06e1f0dd-5fbe-4480-9bb4-6b54ec02d31b&clinical-status=active,recurrence,remission&_revinclude=Provenance:target
 ~~~
 
 **Request Headers**

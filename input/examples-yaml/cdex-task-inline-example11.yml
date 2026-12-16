@@ -21,7 +21,7 @@ input:
     coding:
     - code: data-query
       system: http://hl7.org/fhir/us/davinci-hrex/CodeSystem/hrex-temp
-  valueString: Condition?patient=cdex-example-patient&clinical-status=active,recurrance,remission
+  valueString: Condition?patient=cdex-example-patient&clinical-status=active,recurrence,remission
 - type:
     coding:
     - code: purpose-of-use
