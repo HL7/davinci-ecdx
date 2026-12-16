@@ -103,7 +103,7 @@
           "type": "CodeableConcept",
           "binding": {
             "strength": "extensible",
-            "valueSet": "http://loinc.org/vs/valid-hl7-attachment-requests"
+            "valueSet": "http://hl7.org/fhir/us/davinci-cdex/ValueSet/cdex-attachment-codes"
           }
         },
         {

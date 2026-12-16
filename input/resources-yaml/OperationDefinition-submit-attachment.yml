@@ -145,7 +145,7 @@ parameter:
       binding:
         strength: extensible
         # valueSet: http://hl7.org/fhir/us/davinci-cdex/ValueSet/cdex-attachment
-        valueSet: 'http://loinc.org/vs/valid-hl7-attachment-requests'
+        valueSet: 'http://hl7.org/fhir/us/davinci-cdex/ValueSet/cdex-attachment-codes'
 
     - name: Content
       use: in

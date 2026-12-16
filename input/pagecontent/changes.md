@@ -21,13 +21,15 @@ The changes in this technical correction have been reviewed and commented upon b
 2. **Applied**: (Correction) Correct the Task-based Conformance page and Data Source Server CapabilityStatement. [FHIR-60241](https://jira.hl7.org/browse/FHIR-60241) See Changes:
    - [Conforming to CDex Task Based Approach](task-based-conformance.html)
    - [Data Source Server CapabilityStatement](CapabilityStatement-data-source-server.html)
-3. **Applied**: (Correction) Replace the PAS `extension-paLineNumber`, which PAS 2.2 removed, with `extension-serviceLineNumber` on the CDex Task Attachment Request Profile. [FHIR-60326](https://jira.hl7.org/browse/FHIR-60326) [See Changes Here](StructureDefinition-cdex-task-attachment-request.html)
+3. **Applied**: (Correction) Align with latest PAS extension. [FHIR-60326](https://jira.hl7.org/browse/FHIR-60326) [See Changes Here](StructureDefinition-cdex-task-attachment-request.html)
 
 ##### Compatible, substantive
 
 4. **Applied**: (Correction) Return `201 Created` instead of `200 OK` in response to a POST of Task. [FHIR-50211](https://jira.hl7.org/browse/FHIR-50211) [See Changes Here](task-based-approach.html#sequence-diagram)
 5. **Applied**: (Correction) Correct the guidance on when to use PAS or CDex for requesting prior authorization attachments. [FHIR-57448](https://jira.hl7.org/browse/FHIR-57448) [See Changes Here](burden-reduction.html)
-6. **Applied**: (Correction) Replace the misapplied additional binding on the attachment code element of the CDex Task Attachment Request and CDex Parameters Submit Attachment with a new grouped value set of LOINC attachment codes and X12 PWK01 Report Type Codes. [FHIR-57707](https://jira.hl7.org/browse/FHIR-57707) [See Changes Here](ValueSet-cdex-attachment-codes.html)
+6. **Applied**: (Correction) Replace additional binding with a new grouped value set of LOINC attachment codes and X12 PWK01 Report Type Codes. [FHIR-57707](https://jira.hl7.org/browse/FHIR-57707) See Changes:
+   - [CDex Attachment Codes value set](ValueSet-cdex-attachment-codes.html)
+   - [Submit Attachment Operation](OperationDefinition-submit-attachment.html)
 7. **Applied**: (Correction) Change "shall" to **SHALL** for Data Sources translating business agreements into SMART App Launch scopes. [FHIR-57791](https://jira.hl7.org/browse/FHIR-57791) [See Changes Here](security.html#general-considerations)
 8. **Applied**: (Correction) Replace "the Data Source/Responder" with "the Payer" for Signature verification failure. [FHIR-60234](https://jira.hl7.org/browse/FHIR-60234) [See Changes Here](sending-attachments.html#payer-requirements)
 {:start="4"}
