@@ -1,7 +1,20 @@
 {
   "about": [
     {
-      "reference": "http://example.org/fhir/Claim/cdex-example-claim"
+      "identifier": {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+              "code": "FILL",
+              "display": "Filler Identifier"
+            }
+          ],
+          "text": "Payer Claim ID"
+        },
+        "system": "http://example.org/cdex/payer/claim-ids",
+        "value": "Claim123"
+      }
     }
   ],
   "authoredOn": "2020-10-27T09:34:53-07:00",
@@ -25,18 +38,42 @@
   "priority": "routine",
   "recipient": [
     {
-      "reference": "http://example.org/fhir/Organization/cdex-example-referred-to-provider"
+      "identifier": {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1407071236"
+      },
+      "display": "Referred-To Provider"
     }
   ],
   "requester": {
-    "reference": "http://example.org/fhir/Organization/cdex-example-referred-to-provider"
+    "identifier": {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "1407071236"
+    },
+    "display": "Referred-To Provider"
   },
   "resourceType": "CommunicationRequest",
   "sender": {
-    "reference": "http://example.org/fhir/Organization/cdex-example-referring-provider"
+    "identifier": {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "9941339108"
+    }
   },
   "status": "active",
   "subject": {
-    "reference": "http://example.org/fhir/Patient/cdex-example-patient"
+    "identifier": {
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MB",
+            "display": "Member Number"
+          }
+        ],
+        "text": "Member Number"
+      },
+      "system": "http://example.org/cdex/payer/member-ids",
+      "value": "Member123"
+    }
   }
 }

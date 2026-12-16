@@ -3,7 +3,7 @@
   "id": "cdex-task-example11",
   "basedOn": [
     {
-      "reference": "http://example.org/fhir/CommunicationRequest/cdex-example-authorization"
+      "reference": "http://example.org/fhir/CommunicationRequest/cdex-task-inline-communicationrequest-example1"
     }
   ],
   "status": "requested",
@@ -36,9 +36,10 @@
   "lastModified": "2020-10-26T02:58:55.179Z",
   "requester": {
     "identifier": {
-      "system": "http://example.org/cdex/payer/payer-ids",
-      "value": "Payer123"
-    }
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "1407071236"
+    },
+    "display": "Referred-To Provider"
   },
   "owner": {
     "identifier": {
