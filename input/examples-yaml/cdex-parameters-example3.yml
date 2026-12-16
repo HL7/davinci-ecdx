@@ -20,22 +20,22 @@ parameter:
   valueCode: claim
 - name: PayerId
   valueIdentifier:
-    system: http://example.org/cdex/payer-ids
-    value: payer123
+    system: http://example.org/cdex/payer/payer-ids
+    value: Payer123
 - name: OrganizationId
   valueIdentifier:
     system: http://hl7.org/fhir/sid/us-npi
-    value: '1407071236'
+    value: '1234567893'
 - name: ProviderId
   valueIdentifier:
     system: http://hl7.org/fhir/sid/us-npi
-    value: '9941339108'
+    value: '9941339100'
 - name: MemberId
   valueIdentifier:
-    system: http://example.org/cdex/member-ids
-    value: '234567'
+    system: http://example.org/cdex/payer/member-ids
+    value: Member123
 - name: ServiceDate
-  valueDateTime: '2022-06-16'
+  valueDateTime: '2022-06-13'
 - name: Attachment
   part:
   - name: LineItem
@@ -54,8 +54,8 @@ parameter:
       status: current
       subject:
         identifier:
-          system: http://example.org/cdex/member-ids
-          value: '234567'
+          system: http://example.org/cdex/payer/member-ids
+          value: Member123
       type:
         coding:
         - system: http://loinc.org

@@ -23,7 +23,7 @@ parameter:
         name: PayerId
         valueIdentifier:
             system: 'http://example.org/cdex/payer/payer-ids'
-            value: payer123
+            value: Payer123
     - 
         name: OrganizationId
         valueIdentifier:
