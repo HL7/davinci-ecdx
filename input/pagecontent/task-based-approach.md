@@ -259,13 +259,13 @@ When using subscriptions in CDex, implementers **SHALL** use topic-based subscri
 
 In the subscription mechanism, instead of the Data Consumer regularly querying the Data Source to see if there are changes to existing Tasks, the Data Consumer creates a Subscription instance on the Data Source server. (It's also possible for the data source to configure subscriptions for clients; in other words, it can create subscriptions administratively. However, these implementation details are out of scope for this guide.) The Subscription indicates that the Data Consumer wants to be notified about changes to Tasks and provides filters describing what subset of Tasks the Data Consumer is interested in. The Data Source will then push notifications when there are new or updated Tasks and the Data Consumer can then query for the specific Tasks that have changed.
 
-Da Vinci CDex Data Sources who choose to support Subscription **SHALL** comply with the [Subscription R5 Backport Implementation Guide] and the Da Vinci Health Record Exchange (HRex) [Subscription requirements]({{site.data.fhir.ver.hrex}}/task.html#subscription) for subscribing to Task updates. These implementation guides "pre-adopt" the FHIR R5 topic-based subscription approach in R4 implementations since most U.S. EHR vendors have agreed to support it.
+Da Vinci CDex Data Sources that choose to support Subscription **SHALL** comply with the [Subscription R5 Backport Implementation Guide] and the Da Vinci Health Record Exchange (HRex) [Subscription requirements]({{site.data.fhir.ver.hrex}}/task.html#subscription) for subscribing to Task updates. These implementation guides "pre-adopt" the FHIR R5 topic-based subscription approach in R4 implementations since most U.S. EHR vendors have agreed to support it.
 
 ##### HRex Task Subscription Topic
 
 The Da Vinci Health Record Exchange (HRex) guide formally defines the [HRex Task Subscription Topic]({{site.data.fhir.ver.hrex}}/SubscriptionTopic-Task.html) Subscription Topic as a [SubscriptionTopic], a resource defined in FHIR R4B and later versions.
 
-- The Data Source **SHALL** support the HRex Task Subscription Topic and **MAY** support other subscription topics.
+- Da Vinci CDex Data Sources that choose to support Subscription **SHALL** support the HRex Task Subscription Topic and **MAY** support other subscription topics.
 
 Note that this guide does not require support for the FHIR SubscriptionTopic resource or the equivalent Basic resource versions described in the R5 Backport Implementation Guides in order to support subscriptions.
 {:.bg-warning}
@@ -274,12 +274,12 @@ Note that this guide does not require support for the FHIR SubscriptionTopic res
 
 The R5 Backport Implementation Guide defines the [CapabilityStatement SubscriptionTopic Canonical] extension to allow CDex Data Consumers to discover CDex Data Sources' supported subscription topics. This extension enables servers to advertise the canonical URLs of subscription topics available to clients and allows clients to see the list of supported topics on a server. If a Data Source supports subscriptions:
 
-- The Data Source **SHALL** support discovery of the CDex Task Update Subscription Topic canonical URL
-- The Data Source **SHOULD** support discovery using the CapabilityStatement SubscriptionTopic Canonical extension and **MAY** support discovery by some other method.
+- Da Vinci CDex Data Sources that choose to support Subscription **SHALL** support discovery of the HRex Task Subscription Topic canonical URL
+- Da Vinci CDex Data Sources that choose to support Subscription **SHOULD** support discovery using the CapabilityStatement SubscriptionTopic Canonical extension and **MAY** support discovery by some other method.
 
-The example CapabilityStatement snippet shows a Data Source advertising the CDex Task Update Subscription Topic canonical URL with the CapabilityStatement SubscriptionTopic Canonical extension:
+The example CapabilityStatement snippet shows a Data Source advertising the HRex Task Subscription Topic canonical URL with the CapabilityStatement SubscriptionTopic Canonical extension:
 
-{% include examplebutton_default.html example="advertise-topic.md" b_title = 'Click Here To See CapabilityStatement Advertising the CDex Task Update Subscription Topic' %}
+{% include examplebutton_default.html example="advertise-topic.md" b_title = 'Click Here To See CapabilityStatement Advertising the HRex Task Subscription Topic' %}
 
 <!--
 ##### Subscription Resource

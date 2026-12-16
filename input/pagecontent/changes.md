@@ -46,6 +46,7 @@ The changes in this technical correction have been reviewed and commented upon b
 13. **Applied**: (Correction) Various fixes to address errors reported by the current publisher and validator [FHIR-60015](https://jira.hl7.org/browse/FHIR-60015)
 14. **Applied**: (Correction) Align the $submit-attachment parameters table on the Attachments Conformance page with the OperationDefinition. [FHIR-60236](https://jira.hl7.org/browse/FHIR-60236) [See Changes Here](attachments-conformance.html#submit-attachment-parameters-for-sending-attachments)
 15. **Applied**: (Correction) Make the Direct Query Scenario 3 example a Progress note PDF, matching the scenario. [FHIR-60242](https://jira.hl7.org/browse/FHIR-60242) [See Changes Here](direct-query.html#scenario-3)
+16. **Applied**: (Correction) Correct Subscription Topic discovery details. [FHIR-60243](https://jira.hl7.org/browse/FHIR-60243) [See Changes Here](task-based-approach.html#subscription)
 {:start="8"}
 
 
