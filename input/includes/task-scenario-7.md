@@ -76,7 +76,7 @@ GET Task/cdex-task-example18
 
 ~~~
 
-GET [base]Bundle/cdex-electronic-sig-example
+GET [base]Bundle/cdex-document-digital-sig-example
 
 ~~~
 

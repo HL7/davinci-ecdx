@@ -49,7 +49,7 @@ HTTP/1.1 201 Created
 
 Server: CDEX Example Server
 
-Location: http://example.org/FHIR/Task/cdex-task-example2/_history/1
+Location: http://example.org/FHIR/Task/cdex-task-example12/_history/1
 
 ...(other headers)
 
@@ -91,7 +91,7 @@ GET [base]CommunicationRequest/cdex-task-inline-communicationrequest-example1
 
 ~~~
 
-GET Task/cdex-task-example2
+GET Task/cdex-task-example12
 
 ~~~
 
@@ -119,7 +119,7 @@ GET Task/cdex-task-example2
 
 ~~~
 
-POST [base]Condition/858
+GET [base]Condition/858
 
 ~~~
 

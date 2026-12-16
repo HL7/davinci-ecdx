@@ -153,7 +153,7 @@ HTTP/1.1 201 Created
 
 Server: CDEX Example Provider Server
 
-Location: http://example.org/FHIR/QuestionnaireResponse/cdex-questionnaireresponse-inline-example1/_history/1
+Location: http://example.org/FHIR/QuestionnaireResponse/cdex-questionnaireresponse-example1/_history/1
 
 ...(other headers)
 
@@ -165,7 +165,7 @@ Location: http://example.org/FHIR/QuestionnaireResponse/cdex-questionnairerespon
 
 ~~~
 
-PUT [base]/Task/cdex-task-example-22
+PUT [base]/Task/cdex-task-example22
 
 ~~~
 
