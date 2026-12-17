@@ -15,7 +15,7 @@ INFORMATION: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-cde
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-practitionerrole'): The Implementation Guide contains no explicitly linked examples for this profile
 
 
-# 04. === These examples demonstrate DocumentReference Payloads for an operation. The actual content is inline base64 encoded data. Since the narrative would be the human-readable metadata about the document which is easily parsed, it adds little value relative to the cost of adding it. ===
+# 04. === Examples listed in the no-narrative parameter: $submit-attachment Parameters payloads, inline Task, Subscription and Bundle fragments shown in the narrative pages, and signed examples whose narrative would invalidate the signature. ===
 
 %Constraint failed: dom-6: 'A resource should have narrative for robust management%
 
