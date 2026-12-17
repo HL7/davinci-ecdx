@@ -1002,6 +1002,8 @@ definition:
       value: 1.1.0
     - code: version-comparison
       value: 2.0.0
+    - code: version-comparison
+      value: 2.1.0
     - code: bundle-references-resolve
       value: "false"
     - code: no-narrative

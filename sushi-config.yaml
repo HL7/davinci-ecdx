@@ -394,6 +394,7 @@ parameters:
      - 1.0.0
      - 1.1.0
      - 2.0.0
+     - 2.1.0
   bundle-references-resolve: false
   no-narrative:
     - Bundle/cdex-searchbundle-digital-sig-example
