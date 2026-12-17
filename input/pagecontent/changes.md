@@ -56,6 +56,9 @@ The changes in this technical correction have been reviewed and commented upon b
    - [Requesting Attachments Using Questionnaires: DTR App Updates Task](requesting-attachments-questionnaire.html#dtr-app-updates-task)
    - [Requesting Attachments Using Questionnaires: Complete Solicited Attachment Transaction](requesting-attachments-questionnaire.html#complete-solicited-attachment-transaction)
    - [Task Based Approach: Example of Requesting Data Using a FHIR Questionnaire](task-based-approach.html#example-of-requesting-data-using-a-fhir-questionnaire)
+20. **Applied**: (Correction) Add the $submit-attachment Parameters profile to the CapabilityStatements' supportedProfile. [FHIR-60328](https://jira.hl7.org/browse/FHIR-60328) See Changes:
+   - [Data Consumer Server CapabilityStatement](CapabilityStatement-data-consumer-server.html)
+   - [Data Source Client CapabilityStatement](CapabilityStatement-data-source-client.html)
 {:start="10"}
 
 

@@ -341,6 +341,9 @@
             }
           ],
           "type": "Parameters",
+          "supportedProfile": [
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-parameters-submit-attachment"
+          ],
           "documentation": "Required resource type to support the `$submit-attachment` operation",
           "interaction": [
             {
