@@ -32,9 +32,9 @@
   ],
   "kind": "requirements",
   "instantiates": [
-    "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-client|3.1.1",
-    "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-client|6.1.0",
-    "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-client|7.0.0"
+    "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-server|3.1.1",
+    "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-server|6.1.0",
+    "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-server|7.0.0"
   ],
   "_instantiates": [
     {
