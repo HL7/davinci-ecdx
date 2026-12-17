@@ -342,7 +342,7 @@
           ],
           "type": "Parameters",
           "supportedProfile": [
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-parameters-submit-attachment"
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-parameters-submit-attachment|2.1.1"
           ],
           "documentation": "Required resource type to support the `$submit-attachment` operation",
           "interaction": [
@@ -438,7 +438,7 @@
           ],
           "type": "QuestionnaireResponse",
           "supportedProfile": [
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-sdc-questionnaireresponse|2.1.0"
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-sdc-questionnaireresponse|2.1.1"
           ],
           "_supportedProfile": [
             {

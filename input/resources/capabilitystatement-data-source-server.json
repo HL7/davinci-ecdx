@@ -160,7 +160,7 @@
           ],
           "type": "Bundle",
           "supportedProfile": [
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-signature-bundle|2.1.0"
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-signature-bundle|2.1.1"
           ],
           "_supportedProfile": [
             {
@@ -266,7 +266,7 @@
           ],
           "type": "Patient",
           "supportedProfile": [
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-patient-demographics|2.1.0"
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-patient-demographics|2.1.1"
           ],
           "_supportedProfile": [
             {
@@ -398,7 +398,7 @@
           ],
           "type": "PractitionerRole",
           "supportedProfile": [
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-practitionerrole|2.1.0"
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-practitionerrole|2.1.1"
           ],
           "_supportedProfile": [
             {
@@ -610,7 +610,7 @@
           ],
           "type": "QuestionnaireResponse",
           "supportedProfile": [
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-sdc-questionnaireresponse|2.1.0"
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-sdc-questionnaireresponse|2.1.1"
           ],
           "_supportedProfile": [
             {
@@ -809,8 +809,8 @@
           ],
           "type": "Task",
           "supportedProfile": [
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-data-request|2.1.0",
-            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-attachment-request|2.1.0"
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-data-request|2.1.1",
+            "http://hl7.org/fhir/us/davinci-cdex/StructureDefinition/cdex-task-attachment-request|2.1.1"
           ],
           "_supportedProfile": [
             {
